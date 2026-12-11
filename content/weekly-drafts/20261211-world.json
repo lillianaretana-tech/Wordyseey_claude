@@ -1,0 +1,216 @@
+[
+  {
+    "worldId": "restaurant",
+    "vocab": [
+      {
+        "en": "hold off on",
+        "es": "posponer por el momento"
+      },
+      {
+        "en": "put an order through",
+        "es": "enviar un pedido a cocina"
+      },
+      {
+        "en": "serve together",
+        "es": "servir al mismo tiempo"
+      },
+      {
+        "en": "cutoff",
+        "es": "hora límite"
+      }
+    ],
+    "story": {
+      "id": "bruno-20261211-staggered-service-b2",
+      "code": "TABLE→TIMING",
+      "title": "Bruno and the Dinner in Two Rounds",
+      "emoji": "🍽️",
+      "cefr": "B2",
+      "release": "2026-12-11",
+      "sub": "B2 · Coordina cuándo se pide y cuándo se sirve, y confirma qué ocurrirá si cambia la hora de llegada.",
+      "reward": {
+        "xp": 140,
+        "coins": 55
+      },
+      "nodes": [
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "Three places, two arrivals",
+          "en": "Nina and Omar take Bruno to a restaurant that welcomes dogs on its terrace. Their friend Jo is held up at work. Omar needs to leave in forty minutes, so he cannot wait for Jo to eat. Marco brings menus and sets Bruno's water bowl beside a planter, clear of the route he uses to carry plates.",
+          "es": "Nina y Omar llevan a Bruno a un restaurante que admite perros en la terraza. Jo se ha retrasado en el trabajo. Omar debe irse en cuarenta minutos y no puede esperar para comer. Marco trae los menús y pone el tazón de Bruno junto a una jardinera, fuera del paso de los platos."
+        },
+        {
+          "t": "decision",
+          "speaker": "Marco",
+          "line": "Would you like me to wait until your whole party is here before taking any orders?",
+          "opts": [
+            {
+              "x": "Yes, and Omar can order when he leaves.",
+              "ok": false,
+              "fb": "Omar necesita comer antes de irse."
+            },
+            {
+              "x": "Could you take Omar's order now and hold off on mine and Jo's?",
+              "ok": true,
+              "fb": "Distingue qué pedido debe avanzar y cuáles pueden esperar."
+            },
+            {
+              "x": "Could you prepare Jo's usual dish without checking what she wants?",
+              "ok": false,
+              "fb": "Nadie ha confirmado el plato de Jo."
+            }
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "Please hold off ___ sending my order to the kitchen.",
+          "a": "on",
+          "opts": [
+            "at",
+            "on",
+            "by"
+          ],
+          "fb": "“Hold off on” se usa con un sustantivo o una forma en -ing para indicar que algo se pospone."
+        },
+        {
+          "t": "build",
+          "words": [
+            "first",
+            "through",
+            "order",
+            "his",
+            "put",
+            "you",
+            "Could"
+          ],
+          "answer": "Could you put his order through first",
+          "es": "¿Podría enviar primero su pedido a cocina?"
+        },
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "A finish time, not a guess",
+          "en": "Omar chooses soup and a sandwich. Marco says both can arrive in about fifteen minutes. Nina tells him that she would prefer to eat with Jo, provided the kitchen is still taking orders when Jo gets there. Marco explains that the terrace remains open until nine, but the kitchen stops taking orders at eight thirty.",
+          "es": "Omar elige sopa y un sándwich. Marco dice que pueden llegar en unos quince minutos. Nina prefiere comer con Jo, siempre que cocina siga recibiendo pedidos cuando llegue. Marco aclara que la terraza abre hasta las nueve, pero cocina toma pedidos solo hasta las ocho y media."
+        },
+        {
+          "t": "decision",
+          "speaker": "Nina",
+          "line": "What is the useful distinction for Jo?",
+          "opts": [
+            {
+              "x": "She can sit on the terrace until nine, but her order must reach the kitchen before eight thirty.",
+              "ok": true,
+              "fb": "Conserva la diferencia entre horario de terraza y hora límite para pedir."
+            },
+            {
+              "x": "She can order hot food any time before nine.",
+              "ok": false,
+              "fb": "La terraza abierta no prolonga el horario de pedidos."
+            },
+            {
+              "x": "The kitchen stops serving Omar's order at eight thirty regardless of when he ordered.",
+              "ok": false,
+              "fb": "La hora límite se refiere a nuevos pedidos, no a retirar el de Omar."
+            }
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "Omar can order now, ___ Nina would prefer to wait for Jo.",
+          "a": "whereas",
+          "opts": [
+            "unless",
+            "because",
+            "whereas"
+          ],
+          "fb": "“Whereas” contrasta dos preferencias: Omar puede pedir ahora y Nina prefiere esperar."
+        },
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "Keeping options open",
+          "en": "Jo texts that she should arrive at eight twenty-five but cannot guarantee it. Marco suggests checking the menu now and calling the restaurant if her arrival slips. Nina does not order for her without asking; she sends Jo the kitchen deadline and lets her choose whether to place an order by phone. Bruno noses his bowl a few inches towards the aisle, so Omar slides it back beside the planter.",
+          "es": "Jo escribe que espera llegar a las ocho y veinticinco, sin poder garantizarlo. Marco sugiere revisar el menú y llamar si se retrasa. Nina no pide por ella sin consultarle: le envía la hora límite y la deja elegir si quiere pedir por teléfono. Bruno empuja un poco su tazón hacia el pasillo y Omar lo devuelve junto a la jardinera."
+        },
+        {
+          "t": "decision",
+          "speaker": "Marco",
+          "line": "If Jo is running late, she can call to place an order before the cutoff. What should you pass on?",
+          "opts": [
+            {
+              "x": "She has to order now, even if she arrives in time.",
+              "ok": false,
+              "fb": "Llamar es una opción si se retrasa; no tiene que hacerlo ya."
+            },
+            {
+              "x": "You will pick her meal and ask her to pay later.",
+              "ok": false,
+              "fb": "La elección del plato corresponde a Jo."
+            },
+            {
+              "x": "She can choose whether to order by phone if she won't make the cutoff.",
+              "ok": true,
+              "fb": "Preserva la opción y la condición de tiempo."
+            }
+          ]
+        },
+        {
+          "t": "build",
+          "words": [
+            "changes",
+            "time",
+            "arrival",
+            "your",
+            "if",
+            "know",
+            "us",
+            "Let"
+          ],
+          "answer": "Let us know if your arrival time changes",
+          "es": "Avísanos si cambia tu hora de llegada"
+        },
+        {
+          "t": "fill",
+          "q": "Keep Bruno's bowl clear ___ the aisle so Marco can carry the plates past it.",
+          "a": "of",
+          "opts": [
+            "of",
+            "from",
+            "by"
+          ],
+          "fb": "“Clear of” significa fuera del paso o apartado de algo."
+        },
+        {
+          "t": "decision",
+          "speaker": "Jo",
+          "line": "I have arrived before the cutoff. Can we ask for our dishes together, even though Omar has already eaten?",
+          "opts": [
+            {
+              "x": "Yes, but we need to ask Omar to order his soup again.",
+              "ok": false,
+              "fb": "No hace falta volver a pedir la comida de Omar."
+            },
+            {
+              "x": "Yes. Could you serve our two dishes together, please?",
+              "ok": true,
+              "fb": "Pide servir juntas solo las dos comidas pendientes."
+            },
+            {
+              "x": "No. Food for a table can only be ordered once.",
+              "ok": false,
+              "fb": "La escena establece que ese servicio puede hacerse en dos tandas."
+            }
+          ]
+        },
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "Two rounds, one table",
+          "en": "Jo makes it in time to order. Marco serves Nina and Jo together after Omar has finished. Omar leaves when he needs to, and the others stay on the terrace. Bruno finally settles by the planter. Nobody has had to rush or let another person's schedule dictate when they eat.",
+          "es": "Jo llega a tiempo para pedir. Marco sirve juntas las comidas de Nina y Jo después de que Omar termina. Omar se va a la hora prevista y las demás se quedan en la terraza. Bruno se acomoda junto a la jardinera. Nadie tuvo que apurarse ni depender del horario de otra persona para comer."
+        }
+      ]
+    }
+  }
+]

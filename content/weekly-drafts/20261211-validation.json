@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "status": "draft_pending_review",
+  "readings": 6,
+  "reading_questions": 18,
+  "adventure": {
+    "id": "bruno-20261211-staggered-service-b2",
+    "world": "restaurant",
+    "cefr": "B2",
+    "scenes": 4,
+    "exercises": 9,
+    "xp": 140,
+    "coins": 55
+  },
+  "validation": {
+    "root_commit": "e06fceffa57fd276fa0e5ca560f40567b10bb4ab",
+    "root_index_checked": true,
+    "new_story_id_absent": true,
+    "existing_world": true,
+    "supported_types": [
+      "scene",
+      "decision",
+      "fill",
+      "build"
+    ],
+    "repository_readings_compared": 42,
+    "repository_adventures_compared": 10,
+    "pending_prs_checked": [
+      10,
+      11
+    ],
+    "answers_checked": true,
+    "cefr": "editorial assessment"
+  },
+  "supabase": {
+    "inserted": 0,
+    "status": "permission denied on catalogue and ID queries",
+    "pending": [
+      "catalogue comparison",
+      "current columns and constraints",
+      "same-date IDs",
+      "inactive insert only"
+    ]
+  },
+  "published": false
+}
