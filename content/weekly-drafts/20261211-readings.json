@@ -1,0 +1,412 @@
+[
+  {
+    "id": "wdy-20261211-a1",
+    "title": "Ice for Two Glasses",
+    "cefr": "A1",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 1,
+    "blurb": "Nina reparte hielo antes de servir el agua.",
+    "summary": "Nina reparte hielo antes de servir el agua.",
+    "text": "Nina opens the freezer. There are six ice cubes in the tray. She puts two cubes in her glass and three in Leo's glass. One cube is still in the tray. Leo pours water into both glasses. Nina puts the tray back in the freezer. Bruno sits by the kitchen door. His bowl is empty, so Leo fills it with fresh water. Then they all have a drink.",
+    "glossary": [
+      {
+        "term": "freezer",
+        "meaning": "congelador"
+      },
+      {
+        "term": "ice cube",
+        "meaning": "cubo de hielo"
+      },
+      {
+        "term": "both",
+        "meaning": "ambos"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "How many cubes are in Leo's glass?",
+        "options": [
+          "Two",
+          "Three",
+          "Six"
+        ],
+        "answer_index": 1,
+        "explanation": "Leo recibe tres cubos; Nina usa dos."
+      },
+      {
+        "question": "Where does Nina put the tray?",
+        "options": [
+          "Beside the door",
+          "On the table",
+          "Back in the freezer"
+        ],
+        "answer_index": 2,
+        "explanation": "Devuelve la bandeja al congelador."
+      },
+      {
+        "question": "Why does Leo fill Bruno's bowl?",
+        "options": [
+          "It is empty",
+          "The ice is in it",
+          "It is in the freezer"
+        ],
+        "answer_index": 0,
+        "explanation": "El tazón estaba vacío."
+      }
+    ],
+    "coins": 15,
+    "xp": 40,
+    "emoji": "🧊",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612110,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261211-a2",
+    "title": "The Pattern on the Back",
+    "cefr": "A2",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 2,
+    "blurb": "Leo descubre cómo se invierte un dibujo al mirar la tela del otro lado.",
+    "summary": "Leo descubre cómo se invierte un dibujo al mirar la tela del otro lado.",
+    "text": "Leo wanted to make a small cloth bag for his aunt. He had a picture of a leaf and some green thread. He drew the leaf on the back of the cloth so he could follow the lines while he worked. When he turned the cloth over, the stitches looked neat, but the leaf pointed in the opposite direction. Leo thought he had made a mistake. His aunt explained that the two sides of the cloth were like a picture and its reflection. She placed the drawing in front of a mirror to show him. Leo kept the leaf as it was. For the second bag, he turned the drawing over before copying it, so the two bags looked like a pair.",
+    "glossary": [
+      {
+        "term": "thread",
+        "meaning": "hilo"
+      },
+      {
+        "term": "stitch",
+        "meaning": "puntada"
+      },
+      {
+        "term": "reflection",
+        "meaning": "reflejo"
+      },
+      {
+        "term": "pair",
+        "meaning": "par"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why did Leo draw on the back?",
+        "options": [
+          "To hide all the stitches",
+          "To follow the lines while he worked",
+          "To test the colour of the thread"
+        ],
+        "answer_index": 1,
+        "explanation": "Usó el dibujo como guía para las puntadas."
+      },
+      {
+        "question": "What did his aunt use to demonstrate the difference?",
+        "options": [
+          "A second bag",
+          "A different leaf",
+          "A mirror"
+        ],
+        "answer_index": 2,
+        "explanation": "Mostró el dibujo frente a un espejo."
+      },
+      {
+        "question": "What did he change for the second bag?",
+        "options": [
+          "He flipped the drawing before copying it",
+          "He used a different colour",
+          "He removed the first leaf"
+        ],
+        "answer_index": 0,
+        "explanation": "Volteó el dibujo antes de copiarlo para que las dos bolsas formaran un par."
+      }
+    ],
+    "coins": 20,
+    "xp": 60,
+    "emoji": "🧵",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612111,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261211-b1",
+    "title": "The Oars That Moved Together",
+    "cefr": "B1",
+    "category": "Historias",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 3,
+    "blurb": "Una pareja de remo aprende a seguir un compás común.",
+    "summary": "Una pareja de remo aprende a seguir un compás común.",
+    "text": "Nina joined a beginners' rowing club. On her first morning, the coach kept the group on land. Each person sat on a bench and held a short practice pole. When the coach said 'ready', everyone lifted the pole. When she said 'pull', they moved it back together.\n\nNina tried to move as quickly as she could. Her partner, Eli, kept a steady pace. Neither was doing anything difficult on their own, but their movements did not match. The coach asked them to listen for the beat instead of watching the ends of the poles. She clapped slowly until they found the same rhythm.\n\nLater, they tried the movement in a boat with the coach. Nina still wanted to speed up when she felt confident. But whenever she did, Eli had to adjust. By keeping a rhythm they could both follow, they travelled more smoothly. Nina realised that doing her part well meant paying attention to someone else's part too.",
+    "glossary": [
+      {
+        "term": "oar",
+        "meaning": "remo"
+      },
+      {
+        "term": "steady pace",
+        "meaning": "ritmo constante"
+      },
+      {
+        "term": "beat",
+        "meaning": "pulso o compás"
+      },
+      {
+        "term": "smoothly",
+        "meaning": "con fluidez"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What went wrong during the first practice?",
+        "options": [
+          "The partners moved at different speeds",
+          "They both ignored the word 'ready'",
+          "The practice poles were too heavy"
+        ],
+        "answer_index": 0,
+        "explanation": "Nina iba rápido y Eli mantenía un ritmo constante; no se coordinaban."
+      },
+      {
+        "question": "What did the coach use to help them?",
+        "options": [
+          "A faster boat",
+          "A shared beat",
+          "Longer poles"
+        ],
+        "answer_index": 1,
+        "explanation": "Marcó el compás con palmadas."
+      },
+      {
+        "question": "Why did the boat move more smoothly?",
+        "options": [
+          "Nina pulled harder on every stroke",
+          "Eli stopped adjusting to Nina",
+          "The partners followed a rhythm they could share"
+        ],
+        "answer_index": 2,
+        "explanation": "El ritmo común coordinó los movimientos de ambos."
+      }
+    ],
+    "coins": 25,
+    "xp": 80,
+    "emoji": "🚣",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612112,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261211-b2",
+    "title": "A Cooler Way to the Station",
+    "cefr": "B2",
+    "category": "Viajes",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 4,
+    "blurb": "Un grupo compara rutas según la hora, la sombra y el descanso.",
+    "summary": "Un grupo compara rutas según la hora, la sombra y el descanso.",
+    "text": "The shortest walk from the library to the station took twelve minutes. The local walking group used it without question until a new member asked whether there was a cooler route. The shortest street had nearly no shade after midday, and several people usually arrived tired before the walk had properly begun.\n\nNina compared two alternatives. A route through a park was cooler but included a steep slope. A longer street had shade on one side, benches at regular intervals and a crossing with a longer pedestrian signal. The group walked both routes at the time they normally met, rather than assuming that the conditions shown on a morning map or photograph would still apply.\n\nThey kept the short route for early starts and recommended the longer street for afternoon meetings. The instructions gave the extra walking time and noted where people could rest. This gave members enough information to make their own choice.\n\nThe change did not make the shortest route useless. It brought a hidden assumption into view: everyone had been treating minutes as though they measured the whole cost of a journey.",
+    "glossary": [
+      {
+        "term": "slope",
+        "meaning": "pendiente"
+      },
+      {
+        "term": "at regular intervals",
+        "meaning": "a intervalos regulares"
+      },
+      {
+        "term": "pedestrian signal",
+        "meaning": "semáforo peatonal"
+      },
+      {
+        "term": "hidden assumption",
+        "meaning": "supuesto implícito"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What did the original route recommendation overlook?",
+        "options": [
+          "The location of the station",
+          "The effect of afternoon exposure on the walk",
+          "The group's usual starting point"
+        ],
+        "answer_index": 1,
+        "explanation": "El tiempo no reflejaba la falta de sombra después del mediodía."
+      },
+      {
+        "question": "Why try the alternatives at the usual meeting time?",
+        "options": [
+          "To reproduce the conditions members would actually encounter",
+          "To eliminate the difference in route lengths",
+          "To test whether the station moved its entrance"
+        ],
+        "answer_index": 0,
+        "explanation": "La hora influye en condiciones como la sombra; probar a esa hora hacía pertinente la comparación."
+      },
+      {
+        "question": "What principle explains the final recommendation?",
+        "options": [
+          "A single route should serve every departure",
+          "The park should be preferred whenever it is cooler",
+          "What counts as the better route depends on the time and the walkers' needs"
+        ],
+        "answer_index": 2,
+        "explanation": "El grupo conserva dos opciones e informa sobre duración y lugares de descanso."
+      }
+    ],
+    "coins": 30,
+    "xp": 100,
+    "emoji": "🌳",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612113,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261211-c1",
+    "title": "The Tile That No Longer Matched",
+    "cefr": "C1",
+    "category": "Trabajo",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Una reparación distingue el producto especificado del efecto visual buscado.",
+    "summary": "Una reparación distingue el producto especificado del efecto visual buscado.",
+    "text": "A hotel ordered replacement tiles using a sample that had been kept in its maintenance office for years. The manufacturer supplied the same model in the stated colour. Yet on delivery the replacements stood out against the tiles already on the wall. One manager wanted to reject the shipment on the grounds that the colour was wrong. Another argued that a matching product code made the discrepancy irrelevant.\n\nNina, coordinating the renovation, pointed out that they were invoking different standards. The purchase specification referred to a model and finish; the repair plan assumed that a patch would be visually inconspicuous. The first was a statement about the object being bought, the second about how it would look in a particular position beside material that had aged in place. The supplier could meet the former without achieving the latter.\n\nThe team arranged a dry layout before installing anything. A repair confined to one corner looked like an accidental patch. A narrow band running across the wall, using the same number of new tiles, looked deliberate and left the original surface largely intact. The hotel asked the designer to review the approach and amended future purchase briefs to distinguish matching a product from matching its surroundings.\n\nNo one needed to decide which shade was the true one. The useful question was what relationship the replacement should have to the surface it entered.",
+    "glossary": [
+      {
+        "term": "finish",
+        "meaning": "acabado"
+      },
+      {
+        "term": "inconspicuous",
+        "meaning": "poco visible"
+      },
+      {
+        "term": "dry layout",
+        "meaning": "disposición de prueba sin fijar las piezas"
+      },
+      {
+        "term": "purchase brief",
+        "meaning": "especificación de compra"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why could both managers have a point?",
+        "options": [
+          "The delivered tiles matched the product specification but did not blend into the wall",
+          "The manufacturer supplied an unrelated model that happened to blend in",
+          "Colour had not mattered to either the purchase or the repair"
+        ],
+        "answer_index": 0,
+        "explanation": "Uno atendía a la especificación; el otro, al resultado visual esperado en una pared envejecida."
+      },
+      {
+        "question": "What did the dry layout establish?",
+        "options": [
+          "The new tiles would eventually age to the exact same colour",
+          "A different arrangement could make the contrast look intentional",
+          "Using a band required replacing the entire wall"
+        ],
+        "answer_index": 1,
+        "explanation": "La franja daba propósito visual al contraste y usaba la misma cantidad de piezas nuevas."
+      },
+      {
+        "question": "What is the broader implication for specifying replacements?",
+        "options": [
+          "A product code is sufficient whenever materials are old",
+          "Colour should be removed from purchase documents",
+          "Specify the intended result in context as well as the item itself"
+        ],
+        "answer_index": 2,
+        "explanation": "La correspondencia de producto y su integración visual en el lugar son requisitos distintos."
+      }
+    ],
+    "coins": 35,
+    "xp": 120,
+    "emoji": "🔷",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612114,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261211-c2",
+    "title": "In Praise of the Unchosen Minute",
+    "cefr": "C2",
+    "category": "Cultura",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 6,
+    "blurb": "Una pasajera examina la diferencia entre disponer de opciones y tener que rechazarlas.",
+    "summary": "Una pasajera examina la diferencia entre disponer de opciones y tener que rechazarlas.",
+    "text": "Every morning the municipal ferry took seven minutes to cross the harbour. When new screens appeared in the cabin, their designer described the interval as an overlooked opportunity: travellers could check neighbourhood news, answer a poll or scan a code for a discount. The material was neither objectionable nor compulsory. Yet on the first crossing after the installation, Ada felt that something she had rarely noticed had become harder to do.\n\nBefore, she had sometimes read, sometimes watched the water, and sometimes followed a thought she could not recall by the time she reached the other side. She was not nostalgic for a cabin purged of devices; her own phone had always been available. The distinction, as she eventually understood it, lay between having something to do and being addressed as someone whose unoccupied time called for a remedy.\n\nA colleague suggested that she simply ignore the screens. The advice was practical, but it mistook the object of her complaint. Ada could refuse each invitation separately. What she could no longer do quite as easily was inhabit the interval without repeatedly refusing anything. The modest work of declining had taken the place of an equally modest freedom: leaving the use of the minutes undecided.\n\nThe ferry operator eventually put the news and discounts on a single optional display near the exit. Ada occasionally consulted it. Her enjoyment did not discredit the earlier objection. It suggested that an invitation can become more welcome when it no longer defines what it means to be idle in its vicinity.",
+    "glossary": [
+      {
+        "term": "purged of",
+        "meaning": "despojado de"
+      },
+      {
+        "term": "unoccupied time",
+        "meaning": "tiempo desocupado"
+      },
+      {
+        "term": "inhabit the interval",
+        "meaning": "transitar ese intervalo"
+      },
+      {
+        "term": "discredit",
+        "meaning": "restar validez a"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What distinction is central to Ada's argument?",
+        "options": [
+          "Personal devices are harmless but public screens are intrinsically objectionable",
+          "The availability of an activity differs from being treated as if inactivity needs fixing",
+          "Idle time is valuable only if it produces a memorable thought"
+        ],
+        "answer_index": 1,
+        "explanation": "La crítica apunta a la expectativa de ocupar el tiempo, no a que existan opciones."
+      },
+      {
+        "question": "Why does ignoring the screens fail to answer the complaint?",
+        "options": [
+          "It still requires repeatedly declining an invitation that makes a claim on attention",
+          "Ada lacks the practical ability to look away",
+          "The offers are compulsory under the ferry's rules"
+        ],
+        "answer_index": 0,
+        "explanation": "La posibilidad de negarse no restituye del todo la facilidad de dejar el intervalo sin decidir."
+      },
+      {
+        "question": "What does Ada's occasional use of the new display illustrate?",
+        "options": [
+          "She had secretly wanted the cabin to contain more advertising",
+          "Her earlier concern depended on the accuracy of the news",
+          "The placement can change the relationship between an invitation and the person receiving it"
+        ],
+        "answer_index": 2,
+        "explanation": "La versión opcional permite consultar el contenido sin que su presencia defina el uso de todo el trayecto."
+      }
+    ],
+    "coins": 40,
+    "xp": 140,
+    "emoji": "⏳",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612115,
+    "reading_mode": "single"
+  }
+]
