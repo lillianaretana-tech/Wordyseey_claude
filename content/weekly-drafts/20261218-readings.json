@@ -1,0 +1,182 @@
+[
+  {
+    "id": "wdy-20261218-a1",
+    "title": "The Light above the Stairs",
+    "cefr": "A1",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 2,
+    "blurb": "Ana encuentra una escalera oscura y elige una ruta segura con Bruno.",
+    "summary": "Ana encuentra una escalera oscura y elige una ruta segura con Bruno.",
+    "text": "Ana leaves the library with Bruno at six o'clock. The light above the front stairs is off. The stairs are dark. Ana does not use them. She takes Bruno to the side door. There is a light above that door, and the path is clear.\n\nAt the desk, Ana tells Leo, \"The light above the front stairs is not working.\" Leo writes a note for the building team. Ana and Bruno go home by the bright path.",
+    "glossary": [
+      {"term": "stairs", "meaning": "escaleras"},
+      {"term": "light", "meaning": "luz"},
+      {"term": "side door", "meaning": "puerta lateral"},
+      {"term": "clear", "meaning": "despejado"}
+    ],
+    "comprehension_questions": [
+      {"question": "Why does Ana avoid the front stairs?", "options": ["They are dark", "They are wet", "They are closed"], "answer_index": 0, "explanation": "La luz está apagada, por eso las escaleras están oscuras."},
+      {"question": "Which way do Ana and Bruno use?", "options": ["The back window", "The side door", "The front stairs"], "answer_index": 1, "explanation": "Usan la puerta lateral, donde hay luz y el camino está despejado."},
+      {"question": "What does Leo do?", "options": ["He repairs the light immediately", "He walks Bruno home", "He writes a note for the building team"], "answer_index": 2, "explanation": "Leo registra el problema para que el equipo del edificio pueda atenderlo."}
+    ],
+    "coins": 15,
+    "xp": 40,
+    "emoji": "💡",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612180,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261218-a2",
+    "title": "The Tags on the Shoe Rack",
+    "cefr": "A2",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 3,
+    "blurb": "Unas etiquetas sencillas evitan confusiones después de una clase bajo la lluvia.",
+    "summary": "Unas etiquetas sencillas evitan confusiones después de una clase bajo la lluvia.",
+    "text": "It rains before the evening yoga class, so everyone arrives with wet shoes. The teacher asks the group to leave them on a rack near the entrance. Several pairs are black and look almost the same.\n\nMarta finds small paper tags at the front desk. She writes each person's first name on a tag and puts it beside the correct shoes. After class, Ben reaches for Marta's pair, but he sees her name and stops. He finds his own shoes on the lower shelf. The tags are simple, but nobody takes the wrong pair home.",
+    "glossary": [
+      {"term": "wet", "meaning": "mojado"},
+      {"term": "shoe rack", "meaning": "zapatera o estante para zapatos"},
+      {"term": "tag", "meaning": "etiqueta"},
+      {"term": "lower shelf", "meaning": "estante inferior"}
+    ],
+    "comprehension_questions": [
+      {"question": "Why could people confuse the shoes?", "options": ["Many pairs look similar", "The room has no entrance", "Everyone wears red shoes"], "answer_index": 0, "explanation": "Varios pares son negros y se parecen mucho."},
+      {"question": "How does Marta help the group?", "options": ["She dries every pair", "She puts name tags beside the shoes", "She moves the rack outside"], "answer_index": 1, "explanation": "Marta escribe los nombres y coloca cada etiqueta junto al par correcto."},
+      {"question": "Where does Ben find his shoes?", "options": ["Under a chair", "At the front desk", "On the lower shelf"], "answer_index": 2, "explanation": "El texto indica que su propio par estaba en el estante inferior."}
+    ],
+    "coins": 20,
+    "xp": 60,
+    "emoji": "👟",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612181,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261218-b1",
+    "title": "The Map with a Fold across the Lake",
+    "cefr": "B1",
+    "category": "Viajes",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 4,
+    "blurb": "Una marca en un mapa parece un sendero hasta que dos caminantes verifican la leyenda.",
+    "summary": "Una marca en un mapa parece un sendero hasta que dos caminantes verifican la leyenda.",
+    "text": "Before walking around Pine Lake, Noor and Daniel study a paper map. A thin grey line appears to cross the water. Daniel thinks it shows a footbridge and suggests taking that shorter route. Noor is uncertain because the line has no symbol beside it.\n\nThey open the map fully and notice that the grey line continues across the title and the legend. It is only a fold in the paper. The real bridge is marked in blue farther north. They follow the signed path instead of the apparent shortcut.\n\nAt the visitor centre, Daniel mentions the confusing fold. A ranger gives them a flat map and thanks them for checking before leaving the trail. Their walk is longer than expected, but they reach the bridge safely and still have time for lunch.",
+    "glossary": [
+      {"term": "footbridge", "meaning": "puente peatonal"},
+      {"term": "legend", "meaning": "leyenda de un mapa"},
+      {"term": "fold", "meaning": "doblez"},
+      {"term": "signed path", "meaning": "sendero señalizado"}
+    ],
+    "comprehension_questions": [
+      {"question": "What does Daniel first think the grey line represents?", "options": ["A footbridge", "A railway", "A boundary"], "answer_index": 0, "explanation": "Daniel interpreta inicialmente la línea como un puente peatonal."},
+      {"question": "What proves that the grey line is a fold?", "options": ["It disappears in the rain", "It continues across the title and legend", "The ranger draws over it"], "answer_index": 1, "explanation": "Una ruta real no continuaría sobre el título y la leyenda; esa continuidad revela el doblez."},
+      {"question": "What do Noor and Daniel finally do?", "options": ["They cross the lake directly", "They cancel the walk", "They take the marked route to the northern bridge"], "answer_index": 2, "explanation": "Eligen el sendero señalizado que lleva al puente real, ubicado más al norte."}
+    ],
+    "coins": 25,
+    "xp": 80,
+    "emoji": "🗺️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612182,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261218-b2",
+    "title": "The Queue That Began Indoors",
+    "cefr": "B2",
+    "category": "Vida diaria",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Una fila cambia de lugar durante un aguacero y el orden deja de ser evidente.",
+    "summary": "Una fila cambia de lugar durante un aguacero y el orden deja de ser evidente.",
+    "text": "A neighbourhood repair fair offered twenty free appointments for small household appliances. The first visitors formed a queue inside the community hall. When a fire-safety volunteer asked them to clear the corridor, the organiser moved the waiting area to the covered courtyard.\n\nPeople who had just arrived assumed that the courtyard queue had started there. Meanwhile, three visitors who had been waiting indoors returned from moving their cars and found themselves behind newcomers. Rather than arguing about who looked familiar, the organiser checked the numbered cards distributed at the entrance.\n\nThe cards preserved the original order, but one visitor had never received one because she had entered while the desk was being moved. Two people remembered that she had arrived between numbers eight and nine. The organiser wrote 8A on a card, explained the exception aloud and asked whether anyone had contrary information. Nobody did. The queue continued without pretending that the record had been perfect.",
+    "glossary": [
+      {"term": "clear the corridor", "meaning": "despejar el pasillo"},
+      {"term": "covered courtyard", "meaning": "patio techado"},
+      {"term": "preserve the order", "meaning": "conservar el orden"},
+      {"term": "contrary information", "meaning": "información que contradiga lo indicado"}
+    ],
+    "comprehension_questions": [
+      {"question": "Why was the waiting area moved?", "options": ["The corridor needed to remain clear", "The repairs required sunlight", "The numbered cards were outside"], "answer_index": 0, "explanation": "La voluntaria de seguridad pidió despejar el pasillo, así que trasladaron la espera al patio techado."},
+      {"question": "How was the original order mainly reconstructed?", "options": ["By asking who looked familiar", "By checking the numbered cards", "By starting the queue again"], "answer_index": 1, "explanation": "Las tarjetas numeradas ofrecían el registro principal del orden anterior al traslado."},
+      {"question": "Why is card 8A significant?", "options": ["It gives its holder two appointments", "It replaces card number eight", "It records a supported exception without hiding the gap in the system"], "answer_index": 2, "explanation": "8A incorpora el testimonio coincidente y hace visible que hubo una excepción en el registro."}
+    ],
+    "coins": 30,
+    "xp": 100,
+    "emoji": "🎟️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612183,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261218-c1",
+    "title": "The Street Sound in the Interview",
+    "cefr": "C1",
+    "category": "Cultura",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Un archivo oral decide cuánto ruido retirar sin borrar el lugar donde nació un recuerdo.",
+    "summary": "Un archivo oral decide cuánto ruido retirar sin borrar el lugar donde nació un recuerdo.",
+    "text": "For a local oral-history project, Leila interviewed a retired tailor in the room where he had worked for forty years. Halfway through his account of the neighbourhood, a fruit seller called prices from the street below. The voice overlapped a few words, and the audio editor proposed removing the entire interruption with software.\n\nThe tailor objected, though not because every sound had to remain untouched. He explained that the seller's route had shaped the working day: when that call reached the window, the apprentices knew the market was closing. Erasing it would make the recollection cleaner while quietly detaching it from the routine being described.\n\nLeila produced two passages. In the accessible transcript, she restored the obscured words and noted the street call. In the recording, she reduced the volume slightly but retained enough for listeners to recognise it. The archive also indexed the interruption, making it searchable rather than treating it as accidental waste. The solution did not confuse noise with testimony; it acknowledged that context can carry evidence of its own.",
+    "glossary": [
+      {"term": "oral history", "meaning": "historia oral"},
+      {"term": "overlap", "meaning": "superponerse"},
+      {"term": "detach", "meaning": "desvincular"},
+      {"term": "index", "meaning": "catalogar para facilitar la búsqueda"}
+    ],
+    "comprehension_questions": [
+      {"question": "Why does the tailor want part of the street call preserved?", "options": ["It forms part of the routine and meaning he is describing", "He believes audio should never be edited", "The fruit seller is the main subject of the interview"], "answer_index": 0, "explanation": "La llamada marcaba un momento de la jornada laboral y, por tanto, aporta contexto al recuerdo."},
+      {"question": "How do the transcript and recording serve different needs?", "options": ["The transcript hides the interruption while the recording amplifies it", "The transcript restores clarity in words, while the recording retains audible context", "Both remove the street call completely"], "answer_index": 1, "explanation": "La transcripción facilita el acceso al contenido verbal; el audio conserva la huella sonora del lugar."},
+      {"question": "What principle does the final sentence express?", "options": ["All background sound is equivalent to a witness statement", "Technical cleanliness is always historically inaccurate", "Context may be informative even when it is not the primary testimony"], "answer_index": 2, "explanation": "El texto distingue entre testimonio principal y contexto, pero reconoce que este último también puede aportar evidencia."}
+    ],
+    "coins": 35,
+    "xp": 120,
+    "emoji": "🎙️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612184,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261218-c2",
+    "title": "The Chair That Faced Away",
+    "cefr": "C2",
+    "category": "Cultura",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 6,
+    "blurb": "Una silla de museo orientada hacia una pared cuestiona qué significa prestar atención.",
+    "summary": "Una silla de museo orientada hacia una pared cuestiona qué significa prestar atención.",
+    "text": "In the centre of the gallery stood the exhibition's most heavily advertised painting. A single chair had been placed several metres away, yet it faced the opposite wall. Visitors repeatedly turned it around, assuming that a cleaner or an inattentive guest had left it backwards. Each morning the curator restored its apparently perverse orientation.\n\nThe chair was not an artwork, nor was it intended to deny anyone a view. From its seat, the celebrated canvas remained visible in a mirror at the edge of one's vision, while the wall ahead bore small traces of earlier displays: patched holes, a pale rectangle, a pencilled measurement. The arrangement asked whether attention must announce itself by confronting the object it values.\n\nSome critics dismissed the gesture as a lesson whose explanation did more work than the encounter. Their objection was not trivial. If an arrangement became intelligible only through a curatorial note, its invitation to notice might reproduce the very authority it claimed to loosen. The curator therefore shortened the note to one sentence: “You may move the chair; notice what your decision makes central.”\n\nAfter that change, many visitors still turned it. Others did not. The point survived neither as obedience to the original placement nor as rebellion against it, but as a brief awareness that orientation is already an argument, even before anyone supplies the words.",
+    "glossary": [
+      {"term": "perverse orientation", "meaning": "orientación deliberadamente contraria a lo esperado"},
+      {"term": "at the edge of one's vision", "meaning": "en la periferia de la visión"},
+      {"term": "reproduce authority", "meaning": "replicar una relación de autoridad"},
+      {"term": "make central", "meaning": "convertir en el centro de atención"}
+    ],
+    "comprehension_questions": [
+      {"question": "What assumption leads visitors to turn the chair around?", "options": ["Its proper use must be direct viewing of the celebrated painting", "The chair itself is labelled as an interactive artwork", "The opposite wall is temporarily closed"], "answer_index": 0, "explanation": "Los visitantes dan por sentado que sentarse debe servir para mirar frontalmente la obra principal."},
+      {"question": "What tension do the critics identify?", "options": ["The mirror makes the painting impossible to see", "An explanation meant to free attention may impose another authoritative reading", "Visitors are prohibited from changing the arrangement"], "answer_index": 1, "explanation": "La nota explicativa podía dictar cómo interpretar una experiencia que pretendía cuestionar esas jerarquías."},
+      {"question": "What does the shortened note accomplish?", "options": ["It declares that the original position is correct", "It removes every hint of curatorial intention", "It permits action while drawing attention to what each orientation prioritises"], "answer_index": 2, "explanation": "La nota no prescribe una posición; invita a observar qué se vuelve central con cada decisión."}
+    ],
+    "coins": 40,
+    "xp": 140,
+    "emoji": "🪑",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612185,
+    "reading_mode": "single"
+  }
+]
