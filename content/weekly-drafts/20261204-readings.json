@@ -1,0 +1,412 @@
+[
+  {
+    "id": "wdy-20261204-a1",
+    "title": "The Orange on the Plate",
+    "cefr": "A1",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 1,
+    "blurb": "Una naranja para ahora y después.",
+    "summary": "Nina prepara y guarda gajos de naranja antes de salir.",
+    "text": "Nina has an orange. She puts it on a white plate. She washes her hands. Then she opens the orange and puts the pieces on the plate. There are eight pieces. Nina eats four pieces. She puts the other four in a small box for later. The plate is empty now. She washes the plate and puts it on the shelf. The small box goes in her bag. Nina is ready for her walk.",
+    "glossary": [
+      {
+        "term": "plate",
+        "meaning": "plato"
+      },
+      {
+        "term": "pieces",
+        "meaning": "gajos o trozos"
+      },
+      {
+        "term": "shelf",
+        "meaning": "estante"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "How many pieces does Nina eat?",
+        "options": [
+          "Eight",
+          "Four",
+          "Two"
+        ],
+        "answer_index": 1,
+        "explanation": "La naranja tiene ocho gajos y Nina come cuatro."
+      },
+      {
+        "question": "Where does she put the other pieces?",
+        "options": [
+          "In a small box",
+          "On the shelf without a box",
+          "In a bowl of water"
+        ],
+        "answer_index": 0,
+        "explanation": "Guarda los cuatro restantes en una caja pequeña."
+      },
+      {
+        "question": "What happens to the plate at the end?",
+        "options": [
+          "It stays full",
+          "It goes in her bag",
+          "Nina washes it"
+        ],
+        "answer_index": 2,
+        "explanation": "Lava el plato vacío y lo coloca en el estante."
+      }
+    ],
+    "coins": 15,
+    "xp": 40,
+    "emoji": "🍊",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612040,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261204-a2",
+    "title": "The Envelope behind the Calendar",
+    "cefr": "A2",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 2,
+    "blurb": "Una tarjeta que necesita dos recordatorios.",
+    "summary": "Nina organiza los pasos para enviar una tarjeta de cumpleaños.",
+    "text": "Nina wanted to send her cousin a birthday card. She wrote it on Sunday and put it in an envelope, but she had no stamps. She left the envelope behind the kitchen calendar and wrote 'buy a stamp' on Monday's square. On Monday morning, she saw the note while making breakfast. At lunchtime, she bought a stamp near her office. She nearly posted the card there, but then remembered that the envelope was still at home. That evening she put the stamp on it and placed it beside her keys. On Tuesday, she took the envelope with her and posted it on the way to work. Her cousin's birthday was on Friday, so Nina hoped it would arrive in time.",
+    "glossary": [
+      {
+        "term": "envelope",
+        "meaning": "sobre"
+      },
+      {
+        "term": "stamp",
+        "meaning": "sello postal"
+      },
+      {
+        "term": "post",
+        "meaning": "enviar por correo"
+      },
+      {
+        "term": "in time",
+        "meaning": "a tiempo"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why did Nina not post the card on Sunday?",
+        "options": [
+          "She did not know the address",
+          "She had no stamp",
+          "The card was still unwritten"
+        ],
+        "answer_index": 1,
+        "explanation": "El domingo ya había escrito la tarjeta, pero no tenía sellos."
+      },
+      {
+        "question": "What prevented her from posting it at lunchtime?",
+        "options": [
+          "The envelope was at home",
+          "The stamp shop was closed",
+          "Her cousin had moved"
+        ],
+        "answer_index": 0,
+        "explanation": "Compró el sello, pero el sobre seguía detrás del calendario en casa."
+      },
+      {
+        "question": "Why put the envelope beside her keys?",
+        "options": [
+          "To hide it until Friday",
+          "To keep the stamp clean",
+          "To help her remember to take it"
+        ],
+        "answer_index": 2,
+        "explanation": "Dejarlo junto a las llaves facilitaba llevarlo al salir al día siguiente."
+      }
+    ],
+    "coins": 20,
+    "xp": 60,
+    "emoji": "✉️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612041,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261204-b1",
+    "title": "The Match with Two End Times",
+    "cefr": "B1",
+    "category": "Historias",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 3,
+    "blurb": "Dos personas entienden un horario de forma distinta.",
+    "summary": "Una recogida familiar mejora al precisar actividad, lugar y hora.",
+    "text": "Nina offered to collect her nephew after his football match. The club's message said the event would finish at four, so she planned to arrive a few minutes before then. At half past three, her nephew called: the match was over, and most players were leaving.\n\nNina checked the message again. Four o'clock was the end of the club's afternoon programme, which included an optional talk after the match. Her nephew had understood that she would collect him when the game ended. Neither had mentioned the talk.\n\nShe told him to wait with his coach at the agreed entrance and explained that she was on her way. Afterwards, they changed how they made collection plans. Instead of saying 'after the event', they named the activity, the place and a time. They also agreed to tell each other if the programme changed.\n\nThe original message had not contained a wrong time. It had described a larger event than the one they each had in mind.",
+    "glossary": [
+      {
+        "term": "collect",
+        "meaning": "recoger a alguien"
+      },
+      {
+        "term": "optional",
+        "meaning": "opcional"
+      },
+      {
+        "term": "agreed entrance",
+        "meaning": "entrada acordada"
+      },
+      {
+        "term": "in mind",
+        "meaning": "en mente"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why did their expectations differ?",
+        "options": [
+          "The club changed the match date",
+          "They meant different activities by the end of the event",
+          "Nina had ignored a second message"
+        ],
+        "answer_index": 1,
+        "explanation": "El mensaje incluía la charla posterior, mientras el sobrino pensaba solo en el partido."
+      },
+      {
+        "question": "What did Nina ask him to do?",
+        "options": [
+          "Walk home alone",
+          "Join a different team",
+          "Wait with his coach at the entrance"
+        ],
+        "answer_index": 2,
+        "explanation": "Le pidió esperar con el entrenador en la entrada acordada."
+      },
+      {
+        "question": "How did they improve future plans?",
+        "options": [
+          "They specified activity, place and time",
+          "They stopped reading club messages",
+          "They always chose the latest possible time"
+        ],
+        "answer_index": 0,
+        "explanation": "Aclararon la actividad de referencia, el lugar y la hora para no depender de una expresión ambigua."
+      }
+    ],
+    "coins": 25,
+    "xp": 80,
+    "emoji": "⚽",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612042,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261204-b2",
+    "title": "The Jacket with No Return Ticket",
+    "cefr": "B2",
+    "category": "Viajes",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 4,
+    "blurb": "Una donación necesita un destino útil.",
+    "summary": "Una campaña ajusta la recogida de chaquetas a necesidades confirmadas.",
+    "text": "A travel company asked customers to leave unwanted winter jackets at its mountain lodge for reuse. The announcement sounded simple: bring a jacket, help another traveller. Nina, who was helping organise the collection, asked what would happen once the storage room was full.\n\nThe company had arranged transport to the lodge but none away from it. Local volunteers could distribute a few coats, although most residents already owned suitable winter clothing. A large collection might therefore create work and storage costs without meeting a corresponding need.\n\nRather than cancelling the initiative or collecting everything and hoping for the best, the team contacted an organisation in a colder region. It supplied a list of sizes and confirmed how many jackets it could accept. The company then budgeted for onward transport and asked donors to bring only clean, usable items matching the request.\n\nThe resulting collection was smaller than the campaign originally imagined. Yet every accepted jacket had a destination. The team stopped reporting success solely by the number of bags received and began tracking whether the items actually reached people who wanted them.",
+    "glossary": [
+      {
+        "term": "lodge",
+        "meaning": "alojamiento de montaña"
+      },
+      {
+        "term": "onward transport",
+        "meaning": "transporte hasta el siguiente destino"
+      },
+      {
+        "term": "corresponding need",
+        "meaning": "necesidad equivalente"
+      },
+      {
+        "term": "usable",
+        "meaning": "en condiciones de uso"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What gap did Nina identify?",
+        "options": [
+          "Customers were forbidden to donate",
+          "The company had not planned where donations would go next",
+          "The lodge lacked transport for visitors"
+        ],
+        "answer_index": 1,
+        "explanation": "Había transporte de las prendas hasta el alojamiento, pero no desde allí hacia un destino útil."
+      },
+      {
+        "question": "Why limit the accepted donations?",
+        "options": [
+          "To align the collection with confirmed demand and capacity",
+          "To increase the number of bags stored",
+          "To avoid speaking to recipients"
+        ],
+        "answer_index": 0,
+        "explanation": "La lista de tallas y la capacidad acordada permitían responder a una necesidad concreta."
+      },
+      {
+        "question": "What makes the revised measure of success stronger?",
+        "options": [
+          "It counts all offered items as delivered",
+          "It treats storage as the final objective",
+          "It follows items through to their intended recipients"
+        ],
+        "answer_index": 2,
+        "explanation": "Recibir bolsas no demuestra utilidad; comprobar la entrega permite evaluar el resultado."
+      }
+    ],
+    "coins": 30,
+    "xp": 100,
+    "emoji": "🧥",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612043,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261204-c1",
+    "title": "The Orchard beyond the Lease",
+    "cefr": "C1",
+    "category": "Negocios",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "El horizonte de un contrato cambia una decisión.",
+    "summary": "Una cooperativa negocia inversiones cuyo retorno supera el contrato.",
+    "text": "A cooperative leased a small orchard for three years. Its annual results looked healthy: fruit sales covered wages and routine maintenance, and the members expected a surplus. The oldest trees, however, were producing less each season. Replacing them would require expenditure now, while much of the benefit would arrive after the lease expired.\n\nOne member argued that renewal was the landowner's concern. Another proposed reporting the surplus without qualification, since no rule required the cooperative to plant trees it might never harvest. Nina, advising on the cooperative's planning documents, separated two questions: what the current agreement obliged the members to do, and what their figures implied about the orchard's continuing productivity.\n\nA profitable season did not establish that the operating model could sustain itself indefinitely. Equally, acknowledging future renewal costs did not settle who should pay them. The cooperative needed a conversation with the owner about a longer lease, shared investment or a handover arrangement, rather than a moral declaration that one party alone was responsible.\n\nThe members retained their financial results but added a planning note explaining the time horizon behind them. They then opened negotiations before committing funds. The apparent surplus was real within the period measured; the mistake would have been to let that period silently define the life of the enterprise.",
+    "glossary": [
+      {
+        "term": "lease",
+        "meaning": "contrato de arrendamiento"
+      },
+      {
+        "term": "surplus",
+        "meaning": "excedente"
+      },
+      {
+        "term": "time horizon",
+        "meaning": "horizonte temporal"
+      },
+      {
+        "term": "handover",
+        "meaning": "traspaso o entrega"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What creates the planning dilemma?",
+        "options": [
+          "The benefits of renewal may fall beyond the lease period",
+          "Fruit sales cannot cover current wages",
+          "The lease already requires immediate replanting"
+        ],
+        "answer_index": 0,
+        "explanation": "La inversión sería actual y parte importante de sus beneficios llegaría después del contrato."
+      },
+      {
+        "question": "Why separate obligations from productivity?",
+        "options": [
+          "To prove the owner has no interests",
+          "Because legal responsibility and long-term viability are distinct questions",
+          "Because current profits must be fictitious"
+        ],
+        "answer_index": 1,
+        "explanation": "Saber quién debe invertir no es lo mismo que evaluar si la productividad puede mantenerse."
+      },
+      {
+        "question": "How should the final sentence be understood?",
+        "options": [
+          "Short-term profits demonstrate permanent sustainability",
+          "All accounting periods are misleading",
+          "A valid result can support an invalid inference when its time boundary is ignored"
+        ],
+        "answer_index": 2,
+        "explanation": "El excedente del periodo era real; lo injustificado era extrapolarlo a toda la vida del negocio."
+      }
+    ],
+    "coins": 35,
+    "xp": 120,
+    "emoji": "🌳",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612044,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261204-c2",
+    "title": "The Oath in the Rehearsal Room",
+    "cefr": "C2",
+    "category": "Cultura",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 6,
+    "blurb": "Un juramento transforma las relaciones en escena.",
+    "summary": "Una compañía teatral hace comprensible la fuerza pública de una fórmula antigua.",
+    "text": "A theatre company revived a play whose central character swore an oath that contemporary audiences were unlikely to recognise. The director proposed replacing it with a familiar expression of commitment. The substitution would preserve the scene's immediate intelligibility, yet the dramaturg objected that the oath did more than announce sincerity: it placed the speaker under an authority the other characters could invoke against him.\n\nA modern promise, however emphatic, might suggest an inward resolution whose force depended chiefly on the individual's persistence. The older formula belonged to a public economy of obligation. To replace it was therefore to alter the kind of action being performed, even if the emotional temperature remained comparable.\n\nRetaining the original words posed a different difficulty. A programme note could explain their historical significance, but viewers might not read it, and information acquired before the performance would not necessarily become active at the decisive moment. The actors experimented instead with the response to the oath. A witness stepped forward, repeated its final words and later recalled them when the speaker tried to withdraw.\n\nThe production kept the formula, while making its social consequences perceptible through action. Some historical associations inevitably remained inaccessible. The company did not claim to have transported an original meaning intact across centuries. Its more modest achievement was to prevent unfamiliar language from being mistaken for ornamental intensity. What required translation was not merely a phrase but the distribution of power that made saying it consequential.",
+    "glossary": [
+      {
+        "term": "dramaturg",
+        "meaning": "especialista en dramaturgia"
+      },
+      {
+        "term": "inward resolution",
+        "meaning": "determinación interna"
+      },
+      {
+        "term": "invoke",
+        "meaning": "invocar o hacer valer"
+      },
+      {
+        "term": "consequential",
+        "meaning": "con consecuencias relevantes"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What would the proposed substitution risk losing?",
+        "options": [
+          "The distinction between a private resolve and publicly enforceable obligation",
+          "The exact length of the rehearsal",
+          "The character's ability to speak sincerely"
+        ],
+        "answer_index": 0,
+        "explanation": "La fórmula involucraba una autoridad social que otros podían hacer valer, no solo voluntad individual."
+      },
+      {
+        "question": "Why was a programme note insufficient on its own?",
+        "options": [
+          "All viewers would reject historical information",
+          "Background knowledge might not become operative during the scene",
+          "Notes necessarily change the plot"
+        ],
+        "answer_index": 1,
+        "explanation": "Aunque se leyera, la explicación podía no activarse en el momento dramático relevante."
+      },
+      {
+        "question": "What did the actors' solution accomplish?",
+        "options": [
+          "It restored every historical association without loss",
+          "It replaced the oath with a silent gesture",
+          "It made the oath's social force legible through others' responses"
+        ],
+        "answer_index": 2,
+        "explanation": "La reacción del testigo y el recuerdo posterior hacían perceptibles las consecuencias del juramento."
+      }
+    ],
+    "coins": 40,
+    "xp": 140,
+    "emoji": "🎭",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612045,
+    "reading_mode": "single"
+  }
+]

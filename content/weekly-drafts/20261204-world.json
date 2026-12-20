@@ -1,0 +1,237 @@
+[
+  {
+    "worldId": "social",
+    "vocab": [
+      {
+        "en": "headphones",
+        "es": "auriculares"
+      },
+      {
+        "en": "channel",
+        "es": "canal"
+      },
+      {
+        "en": "fully charged",
+        "es": "completamente cargado"
+      },
+      {
+        "en": "return desk",
+        "es": "mesa de devolución"
+      }
+    ],
+    "story": {
+      "id": "bruno-20261204-silent-cinema-b1",
+      "code": "SCREEN→SOUND",
+      "title": "Bruno at the Silent Cinema",
+      "emoji": "🎧",
+      "cefr": "B1",
+      "release": "2026-12-04",
+      "sub": "B1 · Resuelve un problema de audio, pide un cambio y confirma dónde devolver el equipo.",
+      "reward": {
+        "xp": 110,
+        "coins": 45
+      },
+      "nodes": [
+        {
+          "t": "scene",
+          "title": "A film without loudspeakers",
+          "en": "Nina takes Bruno to a dog-friendly film evening in the park. Everyone listens through wireless headphones, so there are no loudspeakers. Bruno stays on his lead beside Nina's chair. At the entrance, a volunteer gives Nina a pair of headphones and a card numbered thirty-two.",
+          "es": "Nina lleva a Bruno a una noche de cine que admite perros en el parque. Todos escuchan con auriculares inalámbricos, sin altavoces. Bruno permanece con su correa junto a la silla. En la entrada, una persona voluntaria entrega a Nina unos auriculares y una tarjeta con el número treinta y dos.",
+          "img": "🐶"
+        },
+        {
+          "t": "decision",
+          "speaker": "Volunteer",
+          "line": "Please keep this card and bring it back with the headphones at the end.",
+          "opts": [
+            {
+              "x": "I should return both the card and the headphones.",
+              "ok": true,
+              "fb": "La indicación pide devolver juntos la tarjeta y los auriculares."
+            },
+            {
+              "x": "I can leave the headphones on my chair.",
+              "ok": false,
+              "fb": "No se ha indicado dejar el equipo en la silla."
+            },
+            {
+              "x": "This card means I can keep the headphones.",
+              "ok": false,
+              "fb": "La tarjeta identifica el préstamo; no permite conservarlo."
+            }
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "Nina listens to the film through wireless ___.",
+          "a": "headphones",
+          "opts": [
+            "headlines",
+            "headphones",
+            "headlights"
+          ],
+          "fb": "“Headphones” son auriculares. “Headlines” son titulares y “headlights”, faros."
+        },
+        {
+          "t": "build",
+          "words": [
+            "headphones",
+            "the",
+            "return",
+            "I",
+            "should",
+            "Where"
+          ],
+          "answer": "Where should I return the headphones",
+          "es": "¿Dónde debo devolver los auriculares?"
+        },
+        {
+          "t": "scene",
+          "title": "The wrong soundtrack",
+          "en": "The screen shows a woman opening a shop, but Nina hears a man describing a football match. She checks the small switch on the headphones. It is set to channel two. The programme card says the film uses channel one. Bruno watches a leaf moving near the chair.",
+          "es": "En pantalla, una mujer abre una tienda, pero Nina oye a un hombre describiendo un partido de fútbol. Revisa el interruptor de los auriculares: está en el canal dos. El programa indica que la película usa el canal uno. Bruno observa una hoja que se mueve junto a la silla.",
+          "img": "🐶"
+        },
+        {
+          "t": "decision",
+          "speaker": "Nina",
+          "line": "What should I try before asking for new headphones?",
+          "opts": [
+            {
+              "x": "Turn the volume as high as possible.",
+              "ok": false,
+              "fb": "Subir el volumen no cambia la fuente del sonido."
+            },
+            {
+              "x": "Switch from channel two to channel one.",
+              "ok": true,
+              "fb": "El programa identifica el canal de la película; conviene seleccionarlo primero."
+            },
+            {
+              "x": "Tell the organisers to change the film.",
+              "ok": false,
+              "fb": "La diferencia se explica por el canal, no por la elección de película."
+            }
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "The sound does not match the film because Nina is on the wrong ___.",
+          "a": "channel",
+          "opts": [
+            "chapter",
+            "chair",
+            "channel"
+          ],
+          "fb": "“Channel” identifica aquí la señal de audio. La escena muestra que el sonido pertenece a otra transmisión."
+        },
+        {
+          "t": "decision",
+          "speaker": "Volunteer",
+          "line": "Can you hear the film now?",
+          "opts": [
+            {
+              "x": "Yes, changing the channel solved that problem.",
+              "ok": true,
+              "fb": "Confirma que cambiar de canal resolvió ese problema específico."
+            },
+            {
+              "x": "No, I have not tried changing the channel, although I have.",
+              "ok": false,
+              "fb": "Contradice la acción que Nina acaba de realizar."
+            },
+            {
+              "x": "Yes, that means the battery will never run out.",
+              "ok": false,
+              "fb": "Que el canal funcione no garantiza una batería ilimitada."
+            }
+          ]
+        },
+        {
+          "t": "scene",
+          "title": "A different problem",
+          "en": "Half an hour later, the headphones make a short sound and switch off. Nina tries turning them on again, but the power light stays dark. She goes to the equipment desk with Bruno and explains what happened. A volunteer checks the battery and offers a fully charged pair. Nina's card number remains the same.",
+          "es": "Media hora después, los auriculares emiten un sonido breve y se apagan. Nina intenta encenderlos de nuevo, pero la luz sigue apagada. Se acerca con Bruno a la mesa de equipo y explica lo ocurrido. Revisan la batería y le ofrecen unos cargados. Su número de tarjeta sigue siendo el mismo.",
+          "img": "🐶"
+        },
+        {
+          "t": "decision",
+          "speaker": "Nina",
+          "line": "Choose the clearest way to describe this new problem.",
+          "opts": [
+            {
+              "x": "The film has the wrong actors.",
+              "ok": false,
+              "fb": "No describe el fallo del equipo."
+            },
+            {
+              "x": "The channel was wrong earlier, so it must still be wrong.",
+              "ok": false,
+              "fb": "El problema anterior ya se resolvió; ahora el equipo no enciende."
+            },
+            {
+              "x": "The headphones switched off, and the power light will not come on.",
+              "ok": true,
+              "fb": "Comunica las observaciones concretas que ayudan a distinguir un fallo de alimentación."
+            }
+          ]
+        },
+        {
+          "t": "build",
+          "words": [
+            "pair",
+            "charged",
+            "a",
+            "for",
+            "these",
+            "exchange",
+            "I",
+            "Could"
+          ],
+          "answer": "Could I exchange these for a charged pair",
+          "es": "¿Podría cambiar estos por unos cargados?"
+        },
+        {
+          "t": "fill",
+          "q": "The volunteer gives Nina another pair after ___ the battery.",
+          "a": "checking",
+          "opts": [
+            "checked",
+            "checking",
+            "check"
+          ],
+          "fb": "Después de “after” se puede usar la forma -ing: after checking the battery."
+        },
+        {
+          "t": "decision",
+          "speaker": "Volunteer",
+          "line": "Please bring the replacement pair and card thirty-two to the return desk by the exit.",
+          "opts": [
+            {
+              "x": "I should return the first pair, which you already have.",
+              "ok": false,
+              "fb": "El equipo inicial ya quedó en la mesa cuando se hizo el cambio."
+            },
+            {
+              "x": "I should bring this pair and my card to the desk by the exit.",
+              "ok": true,
+              "fb": "Resume correctamente qué devolver y dónde."
+            },
+            {
+              "x": "I should leave the card at the entrance and take the headphones home.",
+              "ok": false,
+              "fb": "La indicación pide entregar juntos los auriculares de reemplazo y la tarjeta."
+            }
+          ]
+        },
+        {
+          "t": "scene",
+          "title": "Everything back in place",
+          "en": "Nina enjoys the rest of the film. When it ends, she returns the replacement headphones with card thirty-two. The volunteer checks the number and thanks her. Bruno stands up, ready for a walk. Nina has followed the story, solved two different problems and returned everything to the right place.",
+          "es": "Nina disfruta el resto de la película. Al terminar, devuelve los auriculares de reemplazo con la tarjeta treinta y dos. Revisan el número y le agradecen. Bruno se levanta, listo para caminar. Nina ha seguido la historia, resuelto dos problemas distintos y devuelto todo en el lugar correcto.",
+          "img": "✅"
+        }
+      ]
+    }
+  }
+]

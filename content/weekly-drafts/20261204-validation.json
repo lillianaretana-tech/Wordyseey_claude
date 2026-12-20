@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-04",
+  "status": "complete_files_pending_database_validation",
+  "readings": 6,
+  "reading_questions": 18,
+  "adventure": {
+    "level": "B1",
+    "world": "social",
+    "scenes": 4,
+    "exercises": 10,
+    "previous_batch": "20261127 C1 Education (PR10 pending)"
+  },
+  "database_inserts": 0,
+  "active": false,
+  "is_active": false,
+  "published": false,
+  "validation": {
+    "root_index_source_checked": true,
+    "world_exists": true,
+    "new_story_id_absent_from_root": true,
+    "types_supported": [
+      "scene",
+      "decision",
+      "fill",
+      "build"
+    ],
+    "correct_answer_indexes": true,
+    "decisions_one_correct": true,
+    "fill_answers_present": true,
+    "build_words_match": true,
+    "repository_batches_reviewed": [
+      "20261017",
+      "20261023",
+      "20261030",
+      "20261106",
+      "20261113",
+      "20261120",
+      "20261127"
+    ],
+    "pending_prs_reviewed": [
+      10
+    ],
+    "originality": "Editorial comparison with available repository batches, including pending content. Full database catalogue not accessible; originality against all current database texts remains unverified.",
+    "cefr": "Editorial progression; not externally certified",
+    "schema": "Prior batch field structure reused; current columns and constraints could not be verified",
+    "idempotence": "No same-date branch or files found in repository; database date-ID check rejected",
+    "database_error": "Permission denied on catalogue query and schema/date-ID checks",
+    "index_modified": false,
+    "auth_permissions_progress_touched": false
+  },
+  "next_steps": [
+    "Restore connector access to existing Supabase project zwbhvuydslwwxobovchh",
+    "Read current catalogue, constraints and same-date IDs before inserting",
+    "Insert only missing rows as inactive drafts; never update earlier rows",
+    "Obtain explicit Lilly approval before activation or publication"
+  ]
+}
