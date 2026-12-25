@@ -1,0 +1,216 @@
+[
+  {
+    "worldId": "technology",
+    "vocab": [
+      {
+        "en": "input source",
+        "es": "fuente de entrada"
+      },
+      {
+        "en": "spare cable",
+        "es": "cable de repuesto"
+      },
+      {
+        "en": "slide",
+        "es": "diapositiva"
+      },
+      {
+        "en": "rule out",
+        "es": "descartar"
+      }
+    ],
+    "story": {
+      "id": "bruno-20261225-projector-input-b1",
+      "code": "PORT→SCREEN",
+      "title": "Bruno and the Blank Projector",
+      "emoji": "📽️",
+      "cefr": "B1",
+      "release": "2026-12-25",
+      "sub": "B1 · Describe qué ves, pide ayuda con un proyector y confirma el resultado tras cambiar una opción.",
+      "reward": {
+        "xp": 110,
+        "coins": 45
+      },
+      "nodes": [
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "The photos are ready",
+          "en": "At a community centre, Vera is about to show photos from the neighbourhood dog walk. The laptop shows the first photo: Bruno with his ears in the wind. The projector is on, but the wall shows a blue box that says “No signal”. Bruno watches the white wall, then turns back to the photo on the laptop.",
+          "es": "En un centro comunitario, Vera se prepara para mostrar las fotos del paseo de perros del barrio. En la computadora aparece la primera: Bruno con las orejas al viento. El proyector está encendido, pero en la pared se lee «Sin señal». Bruno mira la pared y luego vuelve a mirar su foto en la computadora."
+        },
+        {
+          "t": "decision",
+          "speaker": "Sam",
+          "line": "What can you see on each screen?",
+          "opts": [
+            {
+              "x": "The projector shows the photo, but the laptop is off.",
+              "ok": false,
+              "fb": "Es al revés: la foto se ve en la computadora."
+            },
+            {
+              "x": "The laptop shows the photo, and the projector says there is no signal.",
+              "ok": true,
+              "fb": "La respuesta distingue con precisión lo que aparece en cada pantalla."
+            },
+            {
+              "x": "Both screens show the same error message.",
+              "ok": false,
+              "fb": "Solo el proyector muestra el mensaje."
+            }
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "When the image does not reach the projector, it shows ‘No ___’.",
+          "a": "signal",
+          "opts": [
+            "slide",
+            "signal",
+            "sound"
+          ],
+          "fb": "«No signal» significa «sin señal»: el proyector no recibe imagen de la entrada seleccionada."
+        },
+        {
+          "t": "scene",
+          "img": "🔌",
+          "title": "Look at both labels",
+          "en": "Sam checks the cable without moving the laptop. Its end at the projector is plugged into HDMI 2. The small display on the projector says HDMI 1. Vera reaches for a spare cable, but Sam suggests changing one thing at a time.",
+          "es": "Sam revisa el cable sin mover la computadora. Está conectado al puerto HDMI 2 del proyector, pero la pantalla pequeña del aparato indica HDMI 1. Vera busca un cable de repuesto, pero Sam propone cambiar una sola cosa a la vez."
+        },
+        {
+          "t": "decision",
+          "speaker": "Vera",
+          "line": "What should we try first?",
+          "opts": [
+            {
+              "x": "Select HDMI 2 on the projector and leave the cable in place.",
+              "ok": true,
+              "fb": "La fuente seleccionada debe coincidir con el puerto donde está conectado el cable."
+            },
+            {
+              "x": "Select HDMI 1 again without moving the cable.",
+              "ok": false,
+              "fb": "Esa entrada ya está seleccionada y el cable está en HDMI 2."
+            },
+            {
+              "x": "Replace the cable before checking either input.",
+              "ok": false,
+              "fb": "Cambiar primero la entrada permite comprobar la diferencia entre las etiquetas."
+            }
+          ]
+        },
+        {
+          "t": "build",
+          "words": [
+            "plugged",
+            "is",
+            "into",
+            "cable",
+            "The",
+            "HDMI",
+            "2"
+          ],
+          "answer": "The cable is plugged into HDMI 2",
+          "es": "El cable está conectado a HDMI 2"
+        },
+        {
+          "t": "fill",
+          "q": "A cable you keep in case you need another one is a ___ cable.",
+          "a": "spare",
+          "opts": [
+            "shared",
+            "short",
+            "spare"
+          ],
+          "fb": "«Spare» significa «de repuesto»: está disponible por si hace falta."
+        },
+        {
+          "t": "scene",
+          "img": "🐾",
+          "title": "One photo is only the first test",
+          "en": "The picture appears when Vera selects HDMI 2. Bruno gets up at the sound of people laughing at his photo. Vera advances to the next slide; the new photo appears on both screens. She asks a volunteer at the back whether the caption is readable from there.",
+          "es": "La imagen aparece cuando Vera selecciona HDMI 2. Bruno se levanta al oír a la gente reírse con su foto. Vera pasa a la diapositiva siguiente y la nueva foto aparece en ambas pantallas. Luego pregunta a un voluntario del fondo si puede leer el pie de foto desde allí."
+        },
+        {
+          "t": "decision",
+          "speaker": "Sam",
+          "line": "What did advancing to the next slide confirm?",
+          "opts": [
+            {
+              "x": "The speaker volume was set correctly.",
+              "ok": false,
+              "fb": "No se probó ningún altavoz."
+            },
+            {
+              "x": "Every cable in the room was working.",
+              "ok": false,
+              "fb": "La prueba se hizo con un solo cable."
+            },
+            {
+              "x": "The projector was following changes on the laptop.",
+              "ok": true,
+              "fb": "Al cambiar la imagen en las dos pantallas, confirmaron que el proyector seguía a la computadora."
+            }
+          ]
+        },
+        {
+          "t": "build",
+          "words": [
+            "read",
+            "the",
+            "back",
+            "Can",
+            "caption",
+            "you",
+            "from",
+            "the"
+          ],
+          "answer": "Can you read the caption from the back",
+          "es": "¿Puedes leer el pie de foto desde el fondo?"
+        },
+        {
+          "t": "fill",
+          "q": "Vera changed the input ___ on the projector, not the cable.",
+          "a": "source",
+          "opts": [
+            "file",
+            "source",
+            "screen"
+          ],
+          "fb": "«Input source» es la fuente de entrada: aquí seleccionó HDMI 2."
+        },
+        {
+          "t": "decision",
+          "speaker": "Vera",
+          "line": "What would help the next volunteer set up the same projector?",
+          "opts": [
+            {
+              "x": "A note that says the projector is broken.",
+              "ok": false,
+              "fb": "El proyector mostró las fotos al seleccionar la entrada correcta."
+            },
+            {
+              "x": "A note that says to match the selected input to the port with the cable.",
+              "ok": true,
+              "fb": "La regla seguirá sirviendo aunque otra persona use un puerto distinto."
+            },
+            {
+              "x": "A note that says to replace the cable every time.",
+              "ok": false,
+              "fb": "El cable funcionaba y no se cambió."
+            }
+          ]
+        },
+        {
+          "t": "scene",
+          "img": "✅",
+          "title": "Ready for the next volunteer",
+          "en": "The volunteer can read the caption, so Vera starts the show. Sam leaves a short setup note beside the projector. Bruno settles under Vera's chair. He has seen his photograph twice, which seems to be enough for one evening.",
+          "es": "El voluntario puede leer el pie de foto, así que Vera comienza la presentación. Sam deja una nota breve junto al proyector. Bruno se acomoda debajo de la silla de Vera. Ya vio su foto dos veces; al parecer, con eso le basta por esta tarde."
+        }
+      ]
+    }
+  }
+]
