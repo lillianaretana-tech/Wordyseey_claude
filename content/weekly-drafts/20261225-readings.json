@@ -1,0 +1,416 @@
+[
+  {
+    "id": "wdy-20261225-a1",
+    "title": "A Place for the Kite",
+    "cefr": "A1",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 2,
+    "blurb": "Luz busca un lugar donde guardar su cometa sin doblarla.",
+    "summary": "Luz busca un lugar donde guardar su cometa sin doblarla.",
+    "text": "Luz has a new kite. It is green and white. She wants to put it in a drawer, but the drawer is too small. Her brother Nico shows her a big hook on the wall.\n\nLuz puts the kite on the hook. Its long tail hangs down. Bruno looks at the tail, but he cannot reach it. The next morning, Luz takes the kite down. There is wind in the park today.",
+    "glossary": [
+      {
+        "term": "kite",
+        "meaning": "cometa"
+      },
+      {
+        "term": "drawer",
+        "meaning": "cajón"
+      },
+      {
+        "term": "hook",
+        "meaning": "gancho"
+      },
+      {
+        "term": "reach",
+        "meaning": "alcanzar"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why doesn't Luz use the drawer?",
+        "options": [
+          "It is full",
+          "It is too small",
+          "It is too high"
+        ],
+        "answer_index": 1,
+        "explanation": "El cajón es demasiado pequeño para la cometa."
+      },
+      {
+        "question": "Where does Luz put the kite?",
+        "options": [
+          "On a hook",
+          "Under the bed",
+          "Near the door"
+        ],
+        "answer_index": 0,
+        "explanation": "Nico le muestra un gancho en la pared y allí la cuelga."
+      },
+      {
+        "question": "Why can Luz fly the kite the next morning?",
+        "options": [
+          "Nico brings another kite",
+          "Bruno finds the tail",
+          "There is wind in the park"
+        ],
+        "answer_index": 2,
+        "explanation": "La última oración indica que ese día hay viento en el parque."
+      }
+    ],
+    "coins": 15,
+    "xp": 40,
+    "emoji": "🪁",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612250,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261225-a2",
+    "title": "One Lantern for Each Window",
+    "cefr": "A2",
+    "category": "Cultura",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 3,
+    "blurb": "Un grupo prepara faroles de papel para una exposición de barrio.",
+    "summary": "Un grupo prepara faroles de papel para una exposición de barrio.",
+    "text": "On Friday, Eva's neighbours made paper lanterns for a small exhibition. The plan was to put one lantern in each of the six library windows. Eva counted seven on the table. She thought someone had made a mistake.\n\nThen Ms Green showed her the seventh lantern. It had a wide opening, so visitors could see how the paper was folded. They put it on a table by the entrance with a piece of flat paper beside it. By the end of the evening, several visitors had tried the first fold for themselves. Eva was glad the extra lantern had a job.",
+    "glossary": [
+      {
+        "term": "lantern",
+        "meaning": "farol"
+      },
+      {
+        "term": "opening",
+        "meaning": "abertura"
+      },
+      {
+        "term": "fold",
+        "meaning": "doblar; doblez"
+      },
+      {
+        "term": "beside",
+        "meaning": "al lado de"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What did the group originally plan for the windows?",
+        "options": [
+          "One lantern per window",
+          "Seven lanterns in one window",
+          "Paper and no lanterns"
+        ],
+        "answer_index": 0,
+        "explanation": "El plan era colocar un farol en cada una de las seis ventanas."
+      },
+      {
+        "question": "What made the seventh lantern useful?",
+        "options": [
+          "It was brighter than the others",
+          "It was the smallest one",
+          "Its opening showed the folds"
+        ],
+        "answer_index": 2,
+        "explanation": "La abertura permitía ver cómo estaba doblado el papel."
+      },
+      {
+        "question": "What did several visitors do?",
+        "options": [
+          "They moved the lanterns to another window",
+          "They tried making the first fold",
+          "They took a lantern home"
+        ],
+        "answer_index": 1,
+        "explanation": "Al final de la tarde, varias personas habían intentado hacer el primer doblez."
+      }
+    ],
+    "coins": 20,
+    "xp": 60,
+    "emoji": "🏮",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612251,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261225-b1",
+    "title": "The Shell with a Passenger",
+    "cefr": "B1",
+    "category": "Viajes",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 4,
+    "blurb": "En una excursión a la costa, Bruno y sus amigos descubren que una concha no está vacía.",
+    "summary": "En una excursión a la costa, Bruno y sus amigos descubren que una concha no está vacía.",
+    "text": "During a walk on the beach, Tessa picked up a striped shell. She wanted to draw it later, so she put it on a flat rock beside her bag. Bruno sniffed the rock. A moment later the shell shifted, although there was hardly any wind.\n\nTessa's brother guessed that the rock was uneven. They waited and watched instead of picking up the shell again. Two tiny legs appeared and then disappeared. A guide from the visitor centre explained that a hermit crab was using the shell as a home. The group stepped back and let the crab move away on its own.\n\nTessa still wanted to remember the stripes. She drew them in her notebook while the shape was fresh in her mind. Back at the centre, she added a second drawing of the legs. Her page now showed something she would never have noticed if the shell had gone straight into her bag.",
+    "glossary": [
+      {
+        "term": "striped",
+        "meaning": "a rayas"
+      },
+      {
+        "term": "shift",
+        "meaning": "moverse un poco"
+      },
+      {
+        "term": "hermit crab",
+        "meaning": "cangrejo ermitaño"
+      },
+      {
+        "term": "fresh in her mind",
+        "meaning": "todavía claro en su memoria"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What was Tessa's first reason for keeping the shell nearby?",
+        "options": [
+          "She wanted to compare it with Bruno's paw",
+          "She wanted to draw it later",
+          "She hoped the guide would identify its colour"
+        ],
+        "answer_index": 1,
+        "explanation": "La colocó junto a su bolsa para poder dibujarla después."
+      },
+      {
+        "question": "What made the uneven-rock explanation less likely?",
+        "options": [
+          "The wind became stronger",
+          "The guide moved the rock",
+          "Two legs appeared from the shell"
+        ],
+        "answer_index": 2,
+        "explanation": "Las patas mostraron que un animal estaba dentro de la concha."
+      },
+      {
+        "question": "What does the second drawing add to the first?",
+        "options": [
+          "A detail that only became visible when they waited",
+          "A record of where the bag was standing",
+          "An explanation of how the stripes formed"
+        ],
+        "answer_index": 0,
+        "explanation": "El dibujo de las patas registra lo que descubrieron al detenerse a observar."
+      }
+    ],
+    "coins": 25,
+    "xp": 80,
+    "emoji": "🐚",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612252,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261225-b2",
+    "title": "Twelve Calls, Four Buildings",
+    "cefr": "B2",
+    "category": "Trabajo",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Un equipo distingue el volumen de llamadas de la cantidad de lugares afectados.",
+    "summary": "Un equipo distingue el volumen de llamadas de la cantidad de lugares afectados.",
+    "text": "On Monday, a housing association received twelve calls about a heating failure. Gemma's manager suggested placing that street at the top of the repair list: another street had generated only six calls. Gemma agreed that the calls mattered, but asked what exactly they were counting.\n\nNine callers on the first street lived in the same building, where a notice had encouraged each resident to report the fault. The remaining callers came from three other buildings. The six calls on the second street, by contrast, came from six separate buildings. Looking only at call totals made the first problem seem more widespread, even though the distribution suggested otherwise.\n\nGemma kept two figures: reports received and buildings affected. She also asked the maintenance team to confirm which buildings had a working backup, since a smaller outage could still be more urgent. The team used all three pieces of information to plan its visits. Nobody deleted the repeated calls: those calls described residents' experiences, even when they referred to the same fault.",
+    "glossary": [
+      {
+        "term": "fault",
+        "meaning": "falla"
+      },
+      {
+        "term": "widespread",
+        "meaning": "extendido"
+      },
+      {
+        "term": "working backup",
+        "meaning": "alternativa de respaldo que funciona"
+      },
+      {
+        "term": "call totals",
+        "meaning": "totales de llamadas"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What made the first street appear to have the wider problem?",
+        "options": [
+          "Its reports mentioned more types of faults",
+          "Its total number of calls was higher",
+          "Its buildings had no backup heating"
+        ],
+        "answer_index": 1,
+        "explanation": "La cifra bruta de doce llamadas superaba las seis de la segunda calle."
+      },
+      {
+        "question": "Why does Gemma keep repeated calls in the records?",
+        "options": [
+          "Each call proves there is another faulty building",
+          "The maintenance team needs an excuse to delay a visit",
+          "They still show what individual residents experienced"
+        ],
+        "answer_index": 2,
+        "explanation": "Aunque describan una misma falla, las llamadas cuentan experiencias de residentes distintos."
+      },
+      {
+        "question": "Why does the story mention backup heating?",
+        "options": [
+          "It shows that how widespread a failure is and how urgent it is are separate questions",
+          "It proves that counting buildings is pointless",
+          "It explains why the first street made fewer reports"
+        ],
+        "answer_index": 0,
+        "explanation": "Una falla en menos edificios puede requerir atención primero si esos edificios carecen de una alternativa."
+      }
+    ],
+    "coins": 30,
+    "xp": 100,
+    "emoji": "☎️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612253,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261225-c1",
+    "title": "Which Chocolate Came First?",
+    "cefr": "C1",
+    "category": "Negocios",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Una cooperativa de cacao descubre que el orden de una cata influye en el sabor que cada persona describe.",
+    "summary": "Una cooperativa de cacao descubre que el orden de una cata influye en el sabor que cada persona describe.",
+    "text": "A cocoa cooperative asked two groups to taste a new dark chocolate alongside its usual bar. The first group described the new recipe as unusually sharp; the second barely noticed the acidity. Both groups had tasted pieces cut from the same bars. Elin, who ran the session, was about to attribute the disagreement to personal preference when she noticed that the two assistants had served the samples in opposite orders.\n\nThe usual bar was sweeter. When it came first, participants seemed to notice the sharpness of the new bar more readily. That did not make their impressions wrong. It meant that a judgement about flavour could partly describe the transition between two mouthfuls. Nor did the second group's experience establish that the acidity was negligible in every setting.\n\nFor the next session, Elin deliberately varied the order, gave everyone water between samples and recorded descriptions before asking for a preference. She also set aside a separate tasting where the new bar was tried on its own. Her colleagues had initially wanted a verdict on whether it was “too sharp”. They ended up with something they could use: a clearer idea of when the sharpness became noticeable, and a way to decide whether that mattered for a bar usually eaten on its own.",
+    "glossary": [
+      {
+        "term": "attribute to",
+        "meaning": "atribuir a"
+      },
+      {
+        "term": "readily",
+        "meaning": "con facilidad"
+      },
+      {
+        "term": "negligible",
+        "meaning": "tan pequeño que apenas importa"
+      },
+      {
+        "term": "set aside",
+        "meaning": "reservar"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why does Elin reconsider her first explanation?",
+        "options": [
+          "The groups received pieces from different batches",
+          "The assistants served the same bars in different sequences",
+          "One group was told which bar to prefer"
+        ],
+        "answer_index": 1,
+        "explanation": "Las barras eran las mismas; la diferencia observada estaba en el orden de presentación."
+      },
+      {
+        "question": "What does the passage suggest about the first group's response?",
+        "options": [
+          "It was valid as an experience but may reflect the contrast with the sweeter bar",
+          "It was useless because participants knew each other",
+          "It proved that the new bar would always taste too acidic"
+        ],
+        "answer_index": 0,
+        "explanation": "La acidez percibida puede ser real y a la vez depender del contraste con el bocado anterior."
+      },
+      {
+        "question": "What does the separate tasting let the team consider?",
+        "options": [
+          "Whether people can identify the cooperative from the packaging",
+          "Whether giving water changes the chocolate recipe",
+          "Whether the sharpness stands out when the bar is eaten by itself"
+        ],
+        "answer_index": 2,
+        "explanation": "La sesión separada aproxima la forma habitual de consumo y permite valorar la acidez sin comparar con la otra barra."
+      }
+    ],
+    "coins": 35,
+    "xp": 120,
+    "emoji": "🍫",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612254,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20261225-c2",
+    "title": "The Forecast at the End of the Novel",
+    "cefr": "C2",
+    "category": "Cultura",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 6,
+    "blurb": "Una editora debate si una nota que aclara el clima de una novela también reduce su incertidumbre.",
+    "summary": "Una editora debate si una nota que aclara el clima de una novela también reduce su incertidumbre.",
+    "text": "The publisher planned to add a note to a reissue of a novel in which a woman hears, on a radio in the next room, that rain is expected by morning. The sentence occurs just before she decides whether to write to her brother. Nothing in the novel suggests that the weather will determine what she does. Nonetheless, several readers had taken the forecast for a coded omen and written elaborate accounts of the storm that never comes.\n\nMara, the editor, initially welcomed a note that would establish the broadcast as a line lifted from a real weather bulletin. She changed her mind when she saw the proposed wording. Calling it “merely a routine forecast” removed one certainty only to supply another: that language taken from ordinary life could do no more than carry its original purpose into a novel. The assumption was odd, given that the woman hears the same words differently before and after she decides not to send the letter.\n\nThe alternative was to include the bulletin in an appendix, without telling readers what its presence settled. Even this was not neutral. Selection itself could lend a fragment importance it had never claimed. Mara accepted that cost, but removed the cross-reference from the page on which the woman pauses. The evidence would be available to someone looking for it. It would not interrupt the reader who, for a few more lines, was still deciding what kind of silence had followed the broadcast.",
+    "glossary": [
+      {
+        "term": "reissue",
+        "meaning": "reedición"
+      },
+      {
+        "term": "coded omen",
+        "meaning": "presagio expresado de forma indirecta"
+      },
+      {
+        "term": "lend importance",
+        "meaning": "conferir importancia"
+      },
+      {
+        "term": "cross-reference",
+        "meaning": "referencia que remite a otra sección"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What is Mara's objection to the word 'merely'?",
+        "options": [
+          "It gives the archival bulletin a date that cannot be verified",
+          "It presents ordinary language as incapable of acquiring another function in fiction",
+          "It leads readers to expect an actual storm"
+        ],
+        "answer_index": 1,
+        "explanation": "La palabra convierte el origen cotidiano de la frase en un límite sobre lo que puede hacer dentro de la novela."
+      },
+      {
+        "question": "What concession does Mara make about the appendix?",
+        "options": [
+          "Including a document may already influence how much significance readers assign it",
+          "A source document always has priority over a fictional sentence",
+          "The notes can eliminate every possible misreading"
+        ],
+        "answer_index": 0,
+        "explanation": "Mara reconoce que la simple selección de un documento puede atribuirle más peso."
+      },
+      {
+        "question": "Why remove the cross-reference from that particular page?",
+        "options": [
+          "Mara wants readers to believe the broadcast was fictional",
+          "Mara has concluded that the weather bulletin is irrelevant",
+          "It preserves the timing of the reader's uncertainty while leaving the source available"
+        ],
+        "answer_index": 2,
+        "explanation": "Desplazar la evidencia protege la pausa narrativa sin impedir que quien quiera consulte el boletín."
+      }
+    ],
+    "coins": 40,
+    "xp": 140,
+    "emoji": "📚",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202612255,
+    "reading_mode": "single"
+  }
+]
