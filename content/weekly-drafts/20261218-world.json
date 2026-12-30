@@ -1,0 +1,124 @@
+[
+  {
+    "worldId": "gym",
+    "vocab": [
+      {"en": "scale an exercise", "es": "adaptar la dificultad de un ejercicio"},
+      {"en": "single out", "es": "señalar o apartar a una persona"},
+      {"en": "range of motion", "es": "rango de movimiento"},
+      {"en": "opt for", "es": "elegir entre alternativas"}
+    ],
+    "story": {
+      "id": "bruno-20261218-three-versions-c1",
+      "code": "PACE→CHOICE",
+      "title": "Bruno and the Three Versions of the Circuit",
+      "emoji": "🏋️",
+      "cefr": "C1",
+      "release": "2026-12-18",
+      "sub": "C1 · Negocia adaptaciones sin hacer suposiciones, ofrece opciones al grupo y confirma criterios de seguridad.",
+      "reward": {"xp": 175, "coins": 65},
+      "nodes": [
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "One circuit, different starting points",
+          "en": "Mia takes Bruno to a dog-friendly outdoor circuit at her neighbourhood gym. The instructor, Evan, has planned three rounds of step-ups, presses and short runs. Before the warm-up, Priya explains privately that a recent ankle injury limits her range of motion, although her clinician has cleared her for controlled exercise. Bruno settles beside her mat as if he has volunteered to supervise it.",
+          "es": "Mia lleva a Bruno a un circuito al aire libre que admite perros. El instructor, Evan, planeó tres rondas de subidas, empujes y carreras cortas. Antes del calentamiento, Priya explica en privado que una lesión reciente limita su rango de movimiento, aunque tiene autorización para hacer ejercicio controlado. Bruno se acomoda junto a su colchoneta como si fuera su supervisor."
+        },
+        {
+          "t": "decision",
+          "speaker": "Evan",
+          "line": "I can give Priya an easier circuit while everyone else follows the real one.",
+          "opts": [
+            {"x": "That would help, because she should be kept apart from the group.", "ok": false, "fb": "Asume que separarla es útil y presenta una sola versión como la auténtica."},
+            {"x": "Could we present several valid versions to everyone and let each person choose?", "ok": true, "fb": "Ofrece opciones al grupo sin revelar información privada ni señalar a Priya."},
+            {"x": "She should ignore the limitation because her clinician allowed exercise.", "ok": false, "fb": "Tener autorización para ejercicio controlado no elimina la limitación descrita."}
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "A movement can be ___ without being removed from the circuit.",
+          "a": "scaled",
+          "opts": ["singled", "scaled", "scattered"],
+          "fb": "“Scaled” indica que la dificultad o el rango se adapta conservando el objetivo del ejercicio."
+        },
+        {
+          "t": "build",
+          "words": ["Everyone", "could", "choose", "the", "version", "that", "suits", "them"],
+          "answer": "Everyone could choose the version that suits them",
+          "es": "Cada persona podría elegir la versión que le convenga"
+        },
+        {
+          "t": "scene",
+          "img": "🪜",
+          "title": "Three versions, one purpose",
+          "en": "Evan demonstrates step-ups at three heights: the ground line, a low platform and a higher box. He explains that all three train balance and leg control. Participants should choose a height they can manage steadily rather than treating the tallest box as the only successful version. Priya selects the ground line; another experienced participant does the same while recovering from a long run.",
+          "es": "Evan demuestra subidas a tres alturas: una línea en el suelo, una plataforma baja y un cajón más alto. Explica que las tres entrenan el equilibrio y el control de las piernas. Cada persona debe elegir una altura que pueda manejar con estabilidad, sin considerar el cajón alto como la única versión válida. Priya elige la línea; otra participante experimentada hace lo mismo mientras se recupera de una carrera larga."
+        },
+        {
+          "t": "decision",
+          "speaker": "Participant",
+          "line": "If I choose the ground line, does that mean I am failing the exercise?",
+          "opts": [
+            {"x": "Yes. Only the highest box counts as a complete repetition.", "ok": false, "fb": "La escena establece que las tres versiones comparten el mismo propósito."},
+            {"x": "No. The aim is controlled movement at an appropriate height.", "ok": true, "fb": "Distingue el objetivo del ejercicio de una jerarquía automática entre alturas."},
+            {"x": "No, because balance is irrelevant to this circuit.", "ok": false, "fb": "El equilibrio y el control son precisamente los objetivos indicados."}
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "Choose a height at which you can move ___.",
+          "a": "steadily",
+          "opts": ["steadily", "barely", "competitively"],
+          "fb": "“Steadily” expresa control y estabilidad, el criterio indicado por el instructor."
+        },
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "A choice is not a diagnosis",
+          "en": "During the second round, Evan notices that Priya has moved from the ground line to the low platform. He begins to congratulate her ankle for improving, but stops. He cannot infer a medical change from one choice. Priya says the ankle feels the same; she simply understands the movement better and wants to try one careful repetition. Bruno stands up too, apparently interpreting every change of station as a group decision.",
+          "es": "Durante la segunda ronda, Evan ve que Priya pasa de la línea a la plataforma baja. Está a punto de felicitarla por la mejoría del tobillo, pero se detiene: no puede inferir un cambio médico a partir de una elección. Priya dice que el tobillo se siente igual; simplemente comprende mejor el movimiento y quiere probar una repetición cuidadosa. Bruno también se levanta, como si cada cambio de estación fuera una decisión colectiva."
+        },
+        {
+          "t": "decision",
+          "speaker": "Evan",
+          "line": "How should I respond to Priya's change of version?",
+          "opts": [
+            {"x": "Your ankle has clearly recovered faster than expected.", "ok": false, "fb": "La elección no demuestra una recuperación clínica."},
+            {"x": "Since you moved up once, you should stay on the platform.", "ok": false, "fb": "Probar una repetición no obliga a mantener esa versión."},
+            {"x": "Check how it feels, and return to the line whenever you prefer.", "ok": true, "fb": "Mantiene el criterio de autoobservación y permite cambiar de opción sin convertirlo en retroceso."}
+          ]
+        },
+        {
+          "t": "build",
+          "words": ["One", "choice", "does", "not", "prove", "a", "medical", "recovery"],
+          "answer": "One choice does not prove a medical recovery",
+          "es": "Una elección no demuestra una recuperación médica"
+        },
+        {
+          "t": "fill",
+          "q": "Priya may ___ for a different version at any round.",
+          "a": "opt",
+          "opts": ["object", "opt", "oblige"],
+          "fb": "“Opt for” significa elegir una alternativa. Aquí puede cambiar de versión en cualquier ronda."
+        },
+        {
+          "t": "scene",
+          "img": "✅",
+          "title": "Progress without a public ranking",
+          "en": "At the end, Evan asks participants to note which version felt controlled and what they might try next time. He does not rank the three options or ask anyone to explain a private reason. Priya records both versions she used. Mia records that she rushed the low platform and will use the ground line next time. Bruno receives no score, but his patient supervision earns him a bowl of water and unanimous approval.",
+          "es": "Al final, Evan pide anotar qué versión se sintió controlada y cuál podrían probar la próxima vez. No clasifica las opciones ni exige explicar motivos privados. Priya registra las dos versiones que usó. Mia anota que se apresuró en la plataforma baja y usará la línea la próxima vez. Bruno no recibe puntuación, pero su paciente supervisión le gana agua y aprobación unánime."
+        },
+        {
+          "t": "decision",
+          "speaker": "Evan",
+          "line": "What is the most useful way to close the class?",
+          "opts": [
+            {"x": "Ask each person to justify publicly why they chose a lower version.", "ok": false, "fb": "Las razones pueden ser privadas y no son necesarias para evaluar el control del movimiento."},
+            {"x": "Rank everyone according to the height they reached.", "ok": false, "fb": "La altura no es una medida universal del objetivo ni del punto de partida."},
+            {"x": "Record what felt controlled and choose a suitable next step.", "ok": true, "fb": "La reflexión se basa en control y próximos pasos, sin convertir las opciones en una jerarquía pública."}
+          ]
+        }
+      ]
+    }
+  }
+]

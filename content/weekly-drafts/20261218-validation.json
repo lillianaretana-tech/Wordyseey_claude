@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-18",
+  "readings": {
+    "count": 6,
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ],
+    "question_count": 18,
+    "all_inactive": true
+  },
+  "world": {
+    "worldId": "gym",
+    "id": "bruno-20261218-three-versions-c1",
+    "cefr": "C1",
+    "scenes": 4,
+    "exercises": 9,
+    "types": [
+      "build",
+      "decision",
+      "fill",
+      "scene"
+    ]
+  },
+  "checks": [
+    "JSON válido",
+    "IDs de fecha únicos",
+    "seis niveles A1–C2",
+    "tres preguntas por lectura",
+    "una respuesta correcta por ejercicio",
+    "explicaciones en español",
+    "builds reordenables",
+    "active=false e is_active=false"
+  ]
+}
