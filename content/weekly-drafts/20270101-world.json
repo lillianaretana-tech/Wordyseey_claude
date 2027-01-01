@@ -1,0 +1,218 @@
+[
+  {
+    "worldId": "daily",
+    "vocab": [
+      {
+        "en": "temporary fence",
+        "es": "cerca temporal"
+      },
+      {
+        "en": "latch",
+        "es": "pestillo"
+      },
+      {
+        "en": "provided that",
+        "es": "siempre que"
+      },
+      {
+        "en": "set aside",
+        "es": "reservar o apartar"
+      }
+    ],
+    "story": {
+      "id": "bruno-20270101-garden-fence-b2",
+      "code": "GATE→GARDEN",
+      "title": "Bruno and the Temporary Garden Fence",
+      "emoji": "🌱",
+      "cefr": "B2",
+      "release": "2027-01-01",
+      "sub": "B2 · Aclara el alcance de un permiso, propone condiciones y acuerda responsabilidades en un jardín comunitario.",
+      "reward": {
+        "xp": 140,
+        "coins": 55
+      },
+      "nodes": [
+        {
+          "t": "scene",
+          "img": "🐶",
+          "title": "A Different Kind of Invitation",
+          "en": "On New Year's morning, Ana and Bruno visit the community garden. The gardener, Mo, has invited neighbours with dogs to help prepare a small outdoor seating area. The main garden contains newly planted beds; a temporary fence separates them from the seating area. Ana asks whether the invitation means that Bruno can go anywhere inside the garden.",
+          "es": "En la mañana de Año Nuevo, Ana y Bruno visitan el jardín comunitario. El jardinero, Mo, ha invitado a vecinos con perros a preparar una zona de descanso al aire libre. El jardín principal tiene bancales recién plantados y una cerca temporal los separa de la zona de descanso. Ana pregunta si la invitación significa que Bruno puede entrar en cualquier parte del jardín."
+        },
+        {
+          "t": "decision",
+          "speaker": "Mo",
+          "line": "Dogs are welcome in the seating area, provided they stay on a lead. The beds remain closed to visitors.",
+          "opts": [
+            {
+              "x": "So Bruno may enter the beds as long as I keep him on a lead.",
+              "ok": false,
+              "fb": "La condición de llevar correa se aplica a la zona de descanso; los bancales siguen cerrados."
+            },
+            {
+              "x": "So dogs cannot come into the garden at all.",
+              "ok": false,
+              "fb": "Mo sí permite perros en una zona concreta."
+            },
+            {
+              "x": "Understood. Bruno can stay with me in the seating area, but we must keep away from the beds.",
+              "ok": true,
+              "fb": "Distingue el permiso de entrada, la condición y la zona excluida."
+            }
+          ]
+        },
+        {
+          "t": "fill",
+          "q": "Dogs can enter the seating area ___ that they remain on a lead.",
+          "a": "provided",
+          "opts": [
+            "unless",
+            "provided",
+            "despite"
+          ],
+          "fb": "«Provided that» equivale a «siempre que» e introduce la condición necesaria."
+        },
+        {
+          "t": "scene",
+          "img": "🪴",
+          "title": "The Gate beside the Tools",
+          "en": "While Ana collects gloves, she notices that the gate in the fence swings open whenever a volunteer carries a wheelbarrow through it. Bruno moves towards the opening, but Ana keeps him close and asks Mo about it. Mo explains that volunteers need to pass through for the next half hour, so simply locking the gate would interrupt their work.",
+          "es": "Mientras Ana recoge unos guantes, observa que el portón de la cerca se abre cuando pasan voluntarios con una carretilla. Bruno se acerca a la abertura, pero Ana lo mantiene a su lado y consulta a Mo. Él explica que los voluntarios necesitan pasar durante otra media hora, así que cerrar el portón con llave interrumpiría su trabajo."
+        },
+        {
+          "t": "decision",
+          "speaker": "Ana",
+          "line": "Which suggestion addresses both the volunteers' access and Bruno's safety?",
+          "opts": [
+            {
+              "x": "Could we assign someone to close the gate after each wheelbarrow passes until the work is finished?",
+              "ok": true,
+              "fb": "La propuesta conserva el acceso necesario y permite mantener cerrado el paso después de cada carretilla."
+            },
+            {
+              "x": "Could we leave the gate wide open because the fence is only temporary?",
+              "ok": false,
+              "fb": "Dejarlo abierto anula la separación entre las zonas."
+            },
+            {
+              "x": "Could we lock the gate now without telling the volunteers?",
+              "ok": false,
+              "fb": "Bloquearlo de inmediato impediría el paso que aún necesitan."
+            }
+          ]
+        },
+        {
+          "t": "build",
+          "words": [
+            "passes",
+            "we",
+            "gate",
+            "Could",
+            "each",
+            "close",
+            "wheelbarrow",
+            "the",
+            "after"
+          ],
+          "answer": "Could we close the gate after each wheelbarrow passes",
+          "es": "¿Podríamos cerrar el portón después de que pase cada carretilla?"
+        },
+        {
+          "t": "fill",
+          "q": "The volunteer checks that the gate's ___ is fully closed.",
+          "a": "latch",
+          "opts": [
+            "handle",
+            "latch",
+            "hinge"
+          ],
+          "fb": "El «latch» es el pestillo que mantiene cerrado el portón; la bisagra permite que gire."
+        },
+        {
+          "t": "scene",
+          "img": "🪑",
+          "title": "A Place to Wait",
+          "en": "Ana and Mo agree to set aside a shaded bench near the entrance while the wheelbarrows are moving. Ana stays there with Bruno. Mo asks a volunteer to supervise the gate. They also agree that the bench arrangement is temporary: once the gate is checked and the carrying work is over, visitors can return to the main seating area.",
+          "es": "Ana y Mo acuerdan reservar un banco a la sombra, cerca de la entrada, mientras pasan las carretillas. Ana se queda allí con Bruno. Mo pide a un voluntario supervisar el portón. También acuerdan que esta medida es temporal: cuando revisen el portón y termine el traslado, los visitantes podrán regresar a la zona principal de descanso."
+        },
+        {
+          "t": "decision",
+          "speaker": "Volunteer",
+          "line": "Can I tell the other neighbours that the seating area is closed for the rest of the day?",
+          "opts": [
+            {
+              "x": "Yes. The arrangement is permanent.",
+              "ok": false,
+              "fb": "No es permanente; solo dura mientras se realiza el traslado y se revisa el portón."
+            },
+            {
+              "x": "Not quite. Please explain that the bench is available for now and the seating area will reopen once both conditions are met.",
+              "ok": true,
+              "fb": "Comunica la alternativa inmediata y las dos condiciones para reabrir."
+            },
+            {
+              "x": "Yes, because the gardener has cancelled all visits.",
+              "ok": false,
+              "fb": "Mo no ha cancelado las visitas; ha acordado una zona de espera."
+            }
+          ]
+        },
+        {
+          "t": "build",
+          "words": [
+            "both",
+            "can",
+            "met",
+            "We",
+            "return",
+            "conditions",
+            "once",
+            "are"
+          ],
+          "answer": "We can return once both conditions are met",
+          "es": "Podemos regresar una vez que se cumplan ambas condiciones"
+        },
+        {
+          "t": "fill",
+          "q": "We have set ___ a bench near the entrance for the time being.",
+          "a": "aside",
+          "opts": [
+            "off",
+            "out",
+            "aside"
+          ],
+          "fb": "«Set aside» significa reservar algo para un uso concreto. «For the time being» indica que es una medida temporal."
+        },
+        {
+          "t": "decision",
+          "speaker": "Mo",
+          "line": "The last wheelbarrow has gone through, and I have checked the latch. What should we do now?",
+          "opts": [
+            {
+              "x": "Let Bruno explore the planted beds freely.",
+              "ok": false,
+              "fb": "La restricción de los bancales continúa vigente."
+            },
+            {
+              "x": "Keep using only the entrance bench even though both conditions have been met.",
+              "ok": false,
+              "fb": "Ya se cumplieron ambas condiciones para volver a la zona de descanso."
+            },
+            {
+              "x": "Return to the seating area with Bruno on his lead, and thank the volunteer.",
+              "ok": true,
+              "fb": "Aplica el acuerdo: la zona de descanso reabre, pero siguen vigentes la correa y los límites del jardín."
+            }
+          ]
+        },
+        {
+          "t": "scene",
+          "img": "✅",
+          "title": "An Agreement That Works",
+          "en": "Ana returns to the seating area with Bruno on his lead. Mo thanks the group for helping him maintain access without leaving the planted beds exposed. Bruno settles beside Ana while the neighbours arrange the chairs. Everyone knows which area they may use and which conditions still apply.",
+          "es": "Ana vuelve a la zona de descanso con Bruno sujeto a su correa. Mo agradece al grupo por mantener el acceso sin dejar expuestos los bancales. Bruno se acomoda junto a Ana mientras los vecinos organizan las sillas. Todos saben qué zona pueden usar y qué condiciones siguen vigentes."
+        }
+      ]
+    }
+  }
+]
