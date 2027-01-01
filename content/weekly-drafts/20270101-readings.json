@@ -1,0 +1,436 @@
+[
+  {
+    "id": "wdy-20270101-a1",
+    "title": "Bruno Meets the Mirror",
+    "cefr": "A1",
+    "category": "Vida diaria",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 2,
+    "blurb": "Bruno descubre su reflejo en un espejo mientras Sara se prepara para salir.",
+    "summary": "Bruno descubre su reflejo en un espejo mientras Sara se prepara para salir.",
+    "text": "Sara stands in front of a mirror. She puts on her hat. Bruno comes into the room and sees a dog in the mirror. He moves his head to the left. The dog in the mirror moves too.\n\nBruno looks behind the mirror, but there is no dog there. Sara laughs and calls him. He walks to the door with her. Now they are ready for their walk.",
+    "glossary": [
+      {
+        "term": "mirror",
+        "meaning": "espejo"
+      },
+      {
+        "term": "put on",
+        "meaning": "ponerse una prenda"
+      },
+      {
+        "term": "to the left",
+        "meaning": "hacia la izquierda"
+      },
+      {
+        "term": "behind",
+        "meaning": "detrás de"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What does Sara put on?",
+        "options": [
+          "Her hat",
+          "Her coat",
+          "Her shoes"
+        ],
+        "answer_index": 0,
+        "explanation": "Sara se pone el sombrero delante del espejo."
+      },
+      {
+        "question": "Where does Bruno look for the other dog?",
+        "options": [
+          "Under the bed",
+          "Behind the mirror",
+          "Outside the door"
+        ],
+        "answer_index": 1,
+        "explanation": "Bruno mira detrás del espejo, donde no hay otro perro."
+      },
+      {
+        "question": "What are Sara and Bruno ready to do?",
+        "options": [
+          "Have lunch",
+          "Go to sleep",
+          "Go for a walk"
+        ],
+        "answer_index": 2,
+        "explanation": "Al final de la lectura ambos están listos para salir a caminar."
+      }
+    ],
+    "coins": 15,
+    "xp": 40,
+    "emoji": "🪞",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202701010,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20270101-a2",
+    "title": "A Turn at the Telescope",
+    "cefr": "A2",
+    "category": "Cultura",
+    "difficulty": "Suave",
+    "season": 3,
+    "read_minutes": 3,
+    "blurb": "Una joven aprende a ajustar un telescopio en una actividad de observación nocturna.",
+    "summary": "Una joven aprende a ajustar un telescopio en una actividad de observación nocturna.",
+    "text": "On Saturday evening, Maya visited a science club with her cousin. A volunteer had set up a telescope in the courtyard. Maya looked through it and saw only a bright, blurry circle. She thought the telescope was pointing at the wrong object.\n\nThe volunteer asked her to turn a small wheel slowly. The circle became clear, and Maya could see details on the Moon. Her cousin was shorter than she was, so the volunteer lowered the seat for him. He also needed to turn the wheel a little.\n\nWhen the next visitors arrived, Maya showed them where the wheel was and explained that each person might need to adjust it.",
+    "glossary": [
+      {
+        "term": "telescope",
+        "meaning": "telescopio"
+      },
+      {
+        "term": "blurry",
+        "meaning": "borroso"
+      },
+      {
+        "term": "wheel",
+        "meaning": "rueda o perilla"
+      },
+      {
+        "term": "lower",
+        "meaning": "bajar"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "What did Maya see at first?",
+        "options": [
+          "A clear picture of the Moon",
+          "A bright, blurry circle",
+          "A dark courtyard"
+        ],
+        "answer_index": 1,
+        "explanation": "Al mirar por primera vez solo vio un círculo brillante y borroso."
+      },
+      {
+        "question": "What did the volunteer tell Maya to do?",
+        "options": [
+          "Turn a small wheel slowly",
+          "Move the telescope outside the courtyard",
+          "Raise the seat"
+        ],
+        "answer_index": 0,
+        "explanation": "El voluntario le indicó que girara lentamente una perilla para enfocar."
+      },
+      {
+        "question": "Why did Maya explain the wheel to the next visitors?",
+        "options": [
+          "She wanted them to change the object",
+          "She had broken the telescope",
+          "Different people might need to adjust the focus"
+        ],
+        "answer_index": 2,
+        "explanation": "Cada visitante podía necesitar ajustar el enfoque de forma ligeramente diferente."
+      }
+    ],
+    "coins": 20,
+    "xp": 60,
+    "emoji": "🔭",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202701011,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20270101-b1",
+    "title": "The Game That Used Both Clocks",
+    "cefr": "B1",
+    "category": "Historias",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 4,
+    "blurb": "Un principiante aprende a administrar su tiempo en una partida amistosa de ajedrez.",
+    "summary": "Un principiante aprende a administrar su tiempo en una partida amistosa de ajedrez.",
+    "text": "At a chess club, Alex was playing his first match with a chess clock. Each player had ten minutes. Alex knew the rules of the game, but he often forgot to press his side of the clock after making a move. His own time continued to disappear while his opponent was thinking.\n\nDuring a practice game, his opponent, Jo, noticed what was happening. Instead of making the next move immediately, she paused the clocks with Alex's agreement and explained how they worked. They began a new practice game with the full ten minutes each.\n\nThis time Alex decided on a short routine: move a piece, check that the move was finished, and press the clock. By the end of the game, he had lost several pieces, but he had not lost time through forgetting the button. Jo suggested that they play again next week. Alex had learned a skill that would still matter even when his chess strategy improved.",
+    "glossary": [
+      {
+        "term": "opponent",
+        "meaning": "oponente"
+      },
+      {
+        "term": "press",
+        "meaning": "presionar"
+      },
+      {
+        "term": "with someone's agreement",
+        "meaning": "con el consentimiento de alguien"
+      },
+      {
+        "term": "piece",
+        "meaning": "pieza de ajedrez"
+      },
+      {
+        "term": "strategy",
+        "meaning": "estrategia"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why did Alex lose time while Jo was thinking?",
+        "options": [
+          "The clocks had been set to different speeds",
+          "Jo had asked for extra time",
+          "Alex had forgotten to press his side of the clock"
+        ],
+        "answer_index": 2,
+        "explanation": "Su reloj seguía contando después de sus jugadas porque no presionaba el botón."
+      },
+      {
+        "question": "How did Jo help Alex understand the problem?",
+        "options": [
+          "She paused the clocks by agreement and explained their operation",
+          "She removed the clock and ended the club activity",
+          "She told him which chess pieces to move"
+        ],
+        "answer_index": 0,
+        "explanation": "Jo acordó detener los relojes y explicó su funcionamiento antes de comenzar otra práctica."
+      },
+      {
+        "question": "What did Alex gain even though he lost pieces?",
+        "options": [
+          "A rule allowing him to take back every move",
+          "A routine for managing his clock correctly",
+          "A different set of chess pieces"
+        ],
+        "answer_index": 1,
+        "explanation": "Adquirió la rutina de mover, verificar y presionar el reloj, independientemente del resultado de la partida."
+      }
+    ],
+    "coins": 25,
+    "xp": 80,
+    "emoji": "♟️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202701012,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20270101-b2",
+    "title": "What the Label Meant by Local",
+    "cefr": "B2",
+    "category": "Negocios",
+    "difficulty": "Media",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Una tienda aclara el significado de una etiqueta de origen para que sus clientes sepan qué están comprando.",
+    "summary": "Una tienda aclara el significado de una etiqueta de origen para que sus clientes sepan qué están comprando.",
+    "text": "A small gift shop placed a label reading “Made locally” beside its new range of canvas bags. The bags had been sewn abroad, but a local artist had created the illustrations and a nearby workshop had printed them. The shopkeeper believed that this creative work justified the label.\n\nA customer who was looking specifically for locally sewn products read it differently. She assumed that the fabric had been cut and stitched in the town. When a member of staff clarified the production process, the customer appreciated the honesty but explained why she had understood the label as a statement about the whole bag.\n\nThe shop did not remove references to the local artist or printer. Instead, it replaced the general claim with two statements: “Illustrated and printed locally” and “Bag manufactured overseas.” It also began asking suppliers which stages of production they could confirm.\n\nThe owner had initially worried that the fuller description would make the products less appealing. In practice, it allowed visitors to support aspects of the local economy without confusing those choices with claims about manufacturing.",
+    "glossary": [
+      {
+        "term": "canvas bag",
+        "meaning": "bolsa de lona"
+      },
+      {
+        "term": "sew",
+        "meaning": "coser"
+      },
+      {
+        "term": "production stage",
+        "meaning": "etapa de producción"
+      },
+      {
+        "term": "manufactured overseas",
+        "meaning": "fabricado en el extranjero"
+      },
+      {
+        "term": "justify a claim",
+        "meaning": "justificar una afirmación"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why did the customer understand the label differently?",
+        "options": [
+          "She believed the images had been printed abroad",
+          "She thought the bag had been cut and sewn locally",
+          "She wanted a bag without an illustration"
+        ],
+        "answer_index": 1,
+        "explanation": "La frase general «Made locally» le hizo pensar que el proceso de confección también era local."
+      },
+      {
+        "question": "How did the shop change the description?",
+        "options": [
+          "It named the local creative stages and the overseas manufacturing separately",
+          "It stopped mentioning the artist altogether",
+          "It advertised every bag as entirely imported"
+        ],
+        "answer_index": 0,
+        "explanation": "Las dos declaraciones distinguen el diseño e impresión locales de la fabricación en el extranjero."
+      },
+      {
+        "question": "What broader lesson follows from the adjustment?",
+        "options": [
+          "A product's origin is always determined by its final price",
+          "Customers cannot make choices based on local production",
+          "A precise claim lets customers support a particular contribution without assuming more than the evidence shows"
+        ],
+        "answer_index": 2,
+        "explanation": "La precisión permite valorar una contribución local real sin atribuirle etapas que no se han confirmado."
+      }
+    ],
+    "coins": 30,
+    "xp": 100,
+    "emoji": "🏷️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202701013,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20270101-c1",
+    "title": "The Bridge in the Tabletop Model",
+    "cefr": "C1",
+    "category": "Tecnología",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 5,
+    "blurb": "Un grupo de ingeniería distingue lo que demuestra una maqueta de lo que falta comprobar.",
+    "summary": "Un grupo de ingeniería distingue lo que demuestra una maqueta de lo que falta comprobar.",
+    "text": "An engineering team was preparing an exhibition about a proposed pedestrian bridge. Its tabletop model looked convincing: the miniature deck stayed level even when a small weight was placed in the centre. A sponsor wanted to describe the demonstration as proof that the full-sized bridge would be comfortable to cross.\n\nRavi, one of the engineers, objected to the wording. The model had been designed to illustrate the arrangement of the supports. It had not been built to reproduce every physical property of the eventual structure, nor had it been tested with moving loads. Its apparent stability could therefore help visitors understand the design without settling how the real bridge might behave.\n\nRather than remove the demonstration, Ravi persuaded the team to give it two distinct labels. One identified the design feature being illustrated; the other named the questions that remained open. A second display showed how the team planned to investigate those questions without pretending that the investigations had already taken place.\n\nThe sponsor initially feared that acknowledging the limits would weaken the exhibition. What visitors actually gained was a clearer distinction between a proposal, an illustration and a tested conclusion. The model retained its appeal, but the explanation no longer invited people to treat a visible resemblance as a guarantee.",
+    "glossary": [
+      {
+        "term": "tabletop model",
+        "meaning": "maqueta de mesa"
+      },
+      {
+        "term": "deck",
+        "meaning": "tablero de un puente"
+      },
+      {
+        "term": "moving loads",
+        "meaning": "cargas en movimiento"
+      },
+      {
+        "term": "settle a question",
+        "meaning": "resolver definitivamente una cuestión"
+      },
+      {
+        "term": "visible resemblance",
+        "meaning": "semejanza visual"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why does Ravi object to the sponsor's proposed description?",
+        "options": [
+          "The model shows the supports but does not establish how the real bridge will behave",
+          "The deck in the model collapsed under its own weight",
+          "The sponsor wants to replace the model with a photograph"
+        ],
+        "answer_index": 0,
+        "explanation": "La maqueta explica la disposición de los soportes, pero no reproduce necesariamente todas las condiciones de la estructura real."
+      },
+      {
+        "question": "What is the function of the two labels?",
+        "options": [
+          "They separate the sponsor from the engineering team",
+          "They distinguish what is being illustrated from what has yet to be investigated",
+          "They provide a list of completed structural tests"
+        ],
+        "answer_index": 1,
+        "explanation": "Una etiqueta explica la función demostrativa y la otra explicita las preguntas que siguen abiertas."
+      },
+      {
+        "question": "Which conclusion best reflects the writer's position?",
+        "options": [
+          "Public exhibits should avoid models whenever a design is unfinished",
+          "The sponsor's preferred description is justified by the model's appearance",
+          "Making the limits of a demonstration explicit can improve its educational value"
+        ],
+        "answer_index": 2,
+        "explanation": "Reconocer los límites permite comprender mejor qué evidencia proporciona la demostración."
+      }
+    ],
+    "coins": 35,
+    "xp": 120,
+    "emoji": "🌉",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202701014,
+    "reading_mode": "single"
+  },
+  {
+    "id": "wdy-20270101-c2",
+    "title": "A Museum of Mistaken Explanations",
+    "cefr": "C2",
+    "category": "Cultura",
+    "difficulty": "Alta",
+    "season": 3,
+    "read_minutes": 6,
+    "blurb": "Una exposición examina cómo narrar los errores del conocimiento sin convertirlos en caricaturas.",
+    "summary": "Una exposición examina cómo narrar los errores del conocimiento sin convertirlos en caricaturas.",
+    "text": "A small museum planned a room devoted to explanations that had once seemed persuasive but were subsequently abandoned. Its first draft proceeded as a succession of blunders: a claim was introduced, a modern correction followed, and the reader was invited to admire the interval separating ignorance from enlightenment.\n\nNora, the curator, found the arrangement too gratifying. By withholding the observations available to the original investigators, it made their conclusions appear arbitrary. By presenting the eventual corrections as isolated revelations, it concealed the laborious business of noticing why an explanation no longer held. Visitors would leave knowing which propositions were false, but not necessarily what had made them plausible, or what sort of evidence had unsettled them.\n\nShe proposed a different arrangement. Each panel would begin with a problem and the resources available to those attempting to solve it. Only then would it introduce the explanation, followed by observations that strained its credibility. The new sequence did not ask visitors to suspend judgment indefinitely. It asked them to recover enough of the original difficulty to make the later correction intelligible as an achievement rather than a foregone conclusion.\n\nOne colleague worried that such generosity might amount to rehabilitating error. Nora disagreed. The point was not to confer enduring validity on a discarded proposition, but to distinguish understanding how a belief arose from endorsing it. A museum could insist on the value of better evidence without encouraging the flattering suspicion that, had we lived in another century, we would invariably have been the ones to recognise it first.",
+    "glossary": [
+      {
+        "term": "subsequently abandoned",
+        "meaning": "abandonado posteriormente"
+      },
+      {
+        "term": "withhold",
+        "meaning": "omitir o retener"
+      },
+      {
+        "term": "strain credibility",
+        "meaning": "poner en duda la credibilidad"
+      },
+      {
+        "term": "foregone conclusion",
+        "meaning": "resultado que se da por descontado"
+      },
+      {
+        "term": "confer validity",
+        "meaning": "otorgar validez"
+      },
+      {
+        "term": "rehabilitate",
+        "meaning": "reivindicar o rehabilitar"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question": "Why does Nora find the original exhibition 'too gratifying'?",
+        "options": [
+          "It treats the old explanations as equally valid today",
+          "It lets present-day visitors feel superior by obscuring the difficulties faced by earlier investigators",
+          "It leaves modern corrections entirely unexplained"
+        ],
+        "answer_index": 1,
+        "explanation": "La exposición inicial facilita una sensación de superioridad al ocultar los problemas y la evidencia disponibles en el pasado."
+      },
+      {
+        "question": "What does recovering the original difficulty achieve?",
+        "options": [
+          "It renders the later correction an understandable accomplishment rather than an inevitable discovery",
+          "It demonstrates that all explanations are equally credible",
+          "It makes it unnecessary to distinguish true claims from false ones"
+        ],
+        "answer_index": 0,
+        "explanation": "Reconstruir el problema permite comprender el mérito de la corrección, en lugar de asumir que era obvia."
+      },
+      {
+        "question": "What distinction is central to Nora's response to her colleague?",
+        "options": [
+          "The difference between a museum and a research laboratory",
+          "The difference between a persuasive claim and a popular exhibition",
+          "The difference between explaining why a belief emerged and endorsing its truth"
+        ],
+        "answer_index": 2,
+        "explanation": "El texto distingue la comprensión histórica de una creencia de la aceptación de su validez."
+      }
+    ],
+    "coins": 40,
+    "xp": 140,
+    "emoji": "🏛️",
+    "active": false,
+    "is_active": false,
+    "sort_order": 202701015,
+    "reading_mode": "single"
+  }
+]
